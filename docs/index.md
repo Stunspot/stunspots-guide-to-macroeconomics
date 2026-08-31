@@ -45,5 +45,5 @@ Use `knowledge-packs/by-report/` when you need precise report-level citation or 
 - Source reports: **13**
 - Compiled packs: **4**
 - Omnibus files: **1**
-- License: **CC BY-NC-SA 4.0**
+- License: **CC BY 4.0**
 - Repository: <https://github.com/Stunspot/stunspots-guide-to-macroeconomics>
