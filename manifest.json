@@ -3,13 +3,16 @@
     "title": "Stunspot’s Guide to Macroeconomics",
     "subtitle": "A model-facing macroeconomics canon for monetary systems, liquidity regimes, financial instability, and institutional strategy.",
     "slug": "macroeconomics",
-    "version": "1.0",
-    "date_released": "2026-06-27",
+    "version": "1.1",
+    "date_released": "2026-12-22",
+    "initial_release_date": "2026-06-27",
     "repository": "https://github.com/Stunspot/stunspots-guide-to-macroeconomics",
     "pages": "https://stunspot.github.io/stunspots-guide-to-macroeconomics/",
+    "doi": "10.5281/zenodo.21039281",
     "author": "Sam “stunspot” Walker",
     "affiliation": "Collaborative Dynamics",
     "license": "Creative Commons Attribution 4.0 International",
+    "license_spdx": "CC-BY-4.0",
     "primary_audience": "AI/RAG systems and model-facing workflows"
   },
   "directory_policy": {
@@ -21,18 +24,78 @@
   },
   "counts": {
     "source_reports": 13,
+    "canon_artifacts": 13,
     "compiled_packs": 4,
     "omnibus_files": 1,
+    "tracked_repository_files": 50,
     "unclassified_files": 0
   },
+  "canon_artifact_ids": [
+    "A-ONT",
+    "B-LIQ",
+    "C-REG",
+    "D-CBI",
+    "E-FIS",
+    "F-CRD",
+    "G-APR",
+    "H-GEO",
+    "I-INV",
+    "J-NAR",
+    "K-CRI",
+    "L-DIA",
+    "M-STR"
+  ],
   "repository_files": {
-    "root": ["README.md", "MANIFEST.md", "manifest.json", "STATUS.md", "CHANGELOG.md", "CITATION.cff", "LICENSE.md", "COPY_CONTEXT.md"],
-    "docs": ["docs/_config.yml", "docs/index.md", "docs/canon-map.md", "docs/how-to-use-this-canon.md", "docs/knowledge-packs.md"],
-    "knowledge_directories": ["knowledge-packs/by-report/", "knowledge-packs/compiled-packs/", "knowledge-packs/omnibus/"]
+    "root": [
+      ".editorconfig",
+      ".gitattributes",
+      ".gitignore",
+      "CHANGELOG.md",
+      "CITATION.cff",
+      "CONTRIBUTING.md",
+      "LICENSE.md",
+      "MANIFEST.md",
+      "README.md",
+      "SECURITY.md",
+      "STATUS.md",
+      "SUPPORT.md",
+      "manifest.json"
+    ],
+    "github": [
+      ".github/ISSUE_TEMPLATE/broken-link-or-file-issue.yml",
+      ".github/ISSUE_TEMPLATE/config.yml",
+      ".github/ISSUE_TEMPLATE/source-quality-or-citation-note.yml",
+      ".github/ISSUE_TEMPLATE/typo-or-clarity-fix.yml",
+      ".github/pull_request_template.md",
+      ".github/workflows/line-ending-policy.yml"
+    ],
+    "docs": [
+      "docs/_config.yml",
+      "docs/_layouts/default.html",
+      "docs/assets/brand/coldwire-bg.jpg",
+      "docs/assets/brand/pages-hero.png",
+      "docs/assets/brand/readme-hero.jpg",
+      "docs/assets/brand/readme-hero.png",
+      "docs/assets/brand/social-preview.png",
+      "docs/assets/css/style.css",
+      "docs/canon-map.md",
+      "docs/how-to-use-this-canon.md",
+      "docs/index.md",
+      "docs/knowledge-packs.md"
+    ],
+    "knowledge_index": [
+      "knowledge-packs/README.md"
+    ],
+    "knowledge_directories": [
+      "knowledge-packs/by-report/",
+      "knowledge-packs/compiled-packs/",
+      "knowledge-packs/omnibus/"
+    ]
   },
   "source_authority_notes": [
     "Source reports are the canonical individual units.",
-    "Compiled packs and omnibus files are derived convenience formats.",
-    "MANIFEST.md preserves source filenames, generated repository paths, and corpus counts."
+    "Compiled packs and omnibus files are deterministically compiled verbatim convenience formats.",
+    "Report M unifies all 13 operational Canon Artifact IDs (A-ONT through M-STR) via a Unified Canon Artifact Registry and Lens-Trigger Routing Matrix.",
+    "MANIFEST.md accounts for 100% of tracked repository files and preserves source-to-output mappings."
   ]
 }

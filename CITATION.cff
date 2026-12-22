@@ -7,8 +7,8 @@ authors:
     given-names: "Sam"
     alias: "stunspot"
     affiliation: "Collaborative Dynamics"
-version: "1.0"
-date-released: "2026-06-27"
+version: "1.1"
+date-released: "2026-12-22"
 license: "CC-BY-4.0"
 doi: "10.5281/zenodo.21039281"
 identifiers:
@@ -16,7 +16,7 @@ identifiers:
     value: "10.5281/zenodo.21039281"
 url: "https://stunspot.github.io/stunspots-guide-to-macroeconomics/"
 repository-code: "https://github.com/Stunspot/stunspots-guide-to-macroeconomics"
-abstract: "A model-facing macroeconomics canon for monetary systems, liquidity regimes, financial instability, and institutional strategy. The corpus contains 13 source reports, 4 compiled AI/RAG upload packs, and 1 omnibus bundle covering money, credit, collateral, liquidity, central banking, fiscal systems, banking intermediation, asset regimes, global currency hierarchy, innovation finance, narrative liquidity, crisis mechanics, diagnostics, and institutional macro strategy."
+abstract: "A model-facing macroeconomics canon for monetary systems, liquidity regimes, financial instability, and institutional strategy. The corpus contains 13 source reports, 13 unified operational Canon Artifact IDs (A-ONT through M-STR), 4 deterministically compiled AI/RAG upload packs, and 1 omnibus bundle covering money, credit, collateral, liquidity, central banking, fiscal systems, banking intermediation, asset regimes, global currency hierarchy, innovation finance, narrative liquidity, crisis mechanics, diagnostics, and institutional macro strategy."
 keywords:
   - "macroeconomics"
   - "macro-finance"
