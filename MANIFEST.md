@@ -4,7 +4,7 @@ Updated: 2026-12-22
 Version: 1.1 (initial v1.0 release: 2026-06-27)  
 Repository: <https://github.com/Stunspot/stunspots-guide-to-macroeconomics>
 
-This manifest records the complete public repository structure, source-to-output mappings, operational artifact inventory, and knowledge-pack organization for *Stunspot’s Guide to Macroeconomics*. All **50 tracked repository files** are explicitly accounted for below.
+This manifest records the complete public repository structure, source-to-output mappings, operational artifact inventory, and knowledge-pack organization for *Stunspot’s Guide to Macroeconomics*. All **50 tracked repository files** are explicitly accounted for in this manifest.
 
 ## Citation and Archive
 

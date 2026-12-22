@@ -1,3 +1,8 @@
+---
+title: Canon Map
+description: Report sequence (A–M), 13 unified Canon Artifact IDs (A-ONT through M-STR), and conceptual build order for Stunspot’s Guide to Macroeconomics.
+---
+
 # Canon Map — Stunspot’s Guide to Macroeconomics
 
 This canon is organized as a sequence of **13 source reports**, labeled **A** through **M**, unified in Report M through **13 operational Canon Artifact IDs (`A-ONT` through `M-STR`)** and a selective Lens-Trigger Routing Matrix. The sequence moves from monetary ontology to liquidity mechanics, macro-causal architecture, policy and institutional systems, market regimes, information dynamics, crisis mechanics, diagnostics, and strategic action.
