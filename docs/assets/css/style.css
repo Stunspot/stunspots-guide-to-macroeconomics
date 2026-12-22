@@ -13,7 +13,27 @@
   --max: 1320px;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0;
+  left: 1rem;
+  z-index: 1000;
+  padding: 0.75rem 1rem;
+  color: #02070c;
+  background: #ffffff;
+  border: 3px solid var(--cyan);
+  border-radius: 0 0 8px 8px;
+  font-weight: 800;
+  transform: translateY(-130%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
 
 html {
   min-height: 100%;
@@ -113,6 +133,12 @@ body::before {
   box-shadow: 0 0 18px rgba(0, 210, 255, 0.18);
 }
 
+a:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
 .content-panel {
   position: relative;
   overflow: hidden;
@@ -173,16 +199,26 @@ h3 {
   color: var(--cyan);
 }
 
-p, li { color: var(--text); }
-em { color: var(--muted); }
-strong { color: #fff; }
+p, li {
+  color: var(--text);
+}
+
+em {
+  color: var(--muted);
+}
+
+strong {
+  color: #fff;
+}
 
 a {
   color: var(--cyan);
   text-underline-offset: 0.18em;
 }
 
-a:hover { color: #fff; }
+a:hover {
+  color: #fff;
+}
 
 blockquote {
   margin: 1.5rem 0;
@@ -226,6 +262,9 @@ pre code {
 }
 
 table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
   width: 100%;
   border-collapse: collapse;
   margin: 1.4rem 0;
@@ -243,7 +282,9 @@ th {
   background: rgba(0, 205, 255, 0.08);
 }
 
-ul, ol { padding-left: 1.4rem; }
+ul, ol {
+  padding-left: 1.4rem;
+}
 
 .site-footer {
   display: flex;
@@ -254,6 +295,16 @@ ul, ol { padding-left: 1.4rem; }
   color: var(--dim);
   font-size: 0.78rem;
   border-top: 1px solid var(--line-soft);
+}
+
+.site-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.site-footer a {
+  color: var(--muted);
 }
 
 @media (max-width: 760px) {
@@ -267,7 +318,9 @@ ul, ol { padding-left: 1.4rem; }
     flex-direction: column;
   }
 
-  .site-nav { justify-content: flex-start; }
+  .site-nav {
+    justify-content: flex-start;
+  }
 
   .content-panel {
     padding: 18px;
@@ -280,5 +333,7 @@ ul, ol { padding-left: 1.4rem; }
     border-radius: 16px 16px 8px 8px;
   }
 
-  .site-footer { flex-direction: column; }
+  .site-footer {
+    flex-direction: column;
+  }
 }

@@ -1,5 +1,7 @@
 title: Stunspot’s Guide to Macroeconomics
 description: A model-facing macroeconomics canon for monetary systems, liquidity regimes, financial instability, and institutional strategy.
+url: "https://stunspot.github.io"
+baseurl: "/stunspots-guide-to-macroeconomics"
 show_downloads: false
 defaults:
   - scope:

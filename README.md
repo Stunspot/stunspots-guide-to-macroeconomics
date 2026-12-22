@@ -37,17 +37,58 @@ Browse the full library: [Gateway Repo](https://github.com/Stunspot/stunspots-gu
 
 ## Start Here
 
-- [Canon Map](./docs/canon-map.md)
-- [How to Use This Canon](./docs/how-to-use-this-canon.md)
-- [Knowledge Packs](./docs/knowledge-packs.md)
-- [Manifest](./MANIFEST.md)
-- [Status](./STATUS.md)
+- [Latest Release](https://github.com/Stunspot/stunspots-guide-to-macroeconomics/releases/latest) — download the packaged release ZIP directly (no Git required).
+- [Canon Map](./docs/canon-map.md) — report sequence (`A`–`M`), 13 Canon Artifact IDs (`A-ONT`–`M-STR`), and build order.
+- [How to Use This Canon](./docs/how-to-use-this-canon.md) — reliable use loop, starter instructions, reading paths, RAG metadata, and troubleshooting.
+- [Knowledge Packs](./docs/knowledge-packs.md) — exact pack sizes, canonical source rules, and format trade-offs.
+- [Manifest](./MANIFEST.md) · [Status](./STATUS.md)
+
+---
+
+## 60-Second Quickstart
+
+### 1. Get the files
+
+Pick whichever route fits your setup:
+
+- **No Git required (recommended for most users):** Download the release ZIP from [Latest Release](https://github.com/Stunspot/stunspots-guide-to-macroeconomics/releases/latest) and extract `knowledge-packs/`.
+- **Download individual Markdown files:** Open [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) (4 volume bundles, `170–297 KB` each; `832 KB` total) or [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) (13 individual reports, `48–85 KB` each) and download only the `.md` files you need.
+- **Clone with Git:**
+
+```bash
+git clone https://github.com/Stunspot/stunspots-guide-to-macroeconomics.git
+```
+
+### 2. Upload the smallest useful pack
+
+All 4 compiled packs total **`832 KB`** (`170–297 KB` per file), fitting cleanly inside most AI project workspaces. If you want tight single-topic focus or operate inside a very small context window, upload just the 1–3 relevant source reports (`48–85 KB` each) from `knowledge-packs/by-report/`.
+
+### 3. Paste a Starter Instruction
+
+```text
+Use Stunspot’s Guide to Macroeconomics as a model-facing macro-financial knowledge canon—not a live market-data feed and not investment, trading, tax, or financial advice. Treat knowledge-packs/by-report/ (Reports A–M) as canonical units. Preserve report codes A–M and Canon Artifact IDs (A-ONT through M-STR) when citing or routing across the canon. Hold Tier 1 framing (A-ONT, B-LIQ, C-REG) silently backstage and use Report M’s Macro-Financial Lens-Trigger Routing Matrix to activate only the 1–3 Tier 2/Tier 3 lenses earned by the question. Satisfy Report M’s Macro Decision-Delta Test by stating verified balance-sheet or formula math, the active regime and binding constraint, and concrete falsifiable triggers. Flag live-data gaps, stale-data risks, and primary-source verification requirements before any capital or market-sensitive action.
+```
+
+### 4. 1-Prompt Smoke Test ("How to tell it worked")
+
+Ask your configured workspace:
+
+> *"A sovereign at 120% debt-to-GDP faces nominal interest rates (`r`) at 5.5%, nominal GDP growth (`g`) at 3.0%, and a primary deficit of 2.0% of GDP, while a corporate treasury holding long-duration sovereign bonds and relying on uncommitted bank credit lines prepares for a shift toward fiscal dominance. Diagnose the debt dynamics, portfolio correlation shift, and treasury vulnerabilities using the loaded canon."*
+
+- **Cold generic answer (canon not active):** Remarks broadly that high debt is risky, rates may stay elevated, and the company should diversify or keep more cash—skipping the debt-snowball math, equity-bond correlation flip, and uncommitted-line fragility.
+- **Canon-grounded answer (loaded cleanly):** Holds Tier 1 (`A-ONT`, `B-LIQ`, `C-REG`) silently backstage and selectively activates **`E-FIS`** (computes the `r - g` debt-snowball equation `Delta d_t = ((r_t - g_t) / (1 + g_t)) * d_{t-1} - pb_t - s_t`, diagnoses Staged Fiscal Dominance, and calculates the stabilizing primary balance), **`G-APR`** (identifies the equity-bond correlation flip from negative to positive under fiscal dominance), and **`M-STR`** (calls out the "dry powder illusion" on uncommitted credit facilities, structures Operating/Contingency/Strategic cash buckets, and specifies falsifiable early-warning triggers)—without emitting all 13 schemas.
+
+### 5. Quick Recovery
+
+- **Upload rejected or truncated:** Step down **Omnibus (`832 KB`) → Compiled Packs (`170–297 KB`; Vol. 4 is largest at `297 KB`) → Individual Reports (`48–85 KB`)**.
+- **Model ignores the canon or gives flat headline commentary:** Narrow loaded files to the 1–3 relevant reports, explicitly name the Report letter and Canon ID (for example, `Report E / E-FIS` or `Report K / K-CRI`), and restate the Starter Instruction.
+- **Output turns into bloated checklist theater:** Tell the model to enforce Report M’s Anti-Bureaucracy Rule—keep Tier 1 (`A-ONT`, `B-LIQ`, `C-REG`) silent backstage and activate only the 1–3 Tier 2/Tier 3 lenses earned by the decision.
 
 ---
 
 ## Corpus Shape
 
-This repository separates navigation from corpus files.
+This repository separates navigation from corpus files. Reports under [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) are the **canonical source authority**.
 
 | Area | Path | Role |
 |---|---|---|
@@ -104,43 +145,36 @@ It covers:
 
 ## Knowledge Packs
 
-For AI Projects, RAG systems, NotebookLM-style tools, long-context workspaces, and local knowledge stores, the guide includes bundled upload formats:
+For AI Projects, RAG systems, NotebookLM-style tools, long-context workspaces, and local knowledge stores, the guide includes bundled upload formats. `knowledge-packs/by-report/` is canonical; if a pack and a source report ever disagree, the source report wins. Avoid indexing multiple tiers in the same RAG store without deduplication.
 
-| Pack | Location | Files | Best Use |
-|---|---|---:|---|
-| **By Report** | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | 13 | Highest source traceability. Best when you need report-level citations, selective upload, or surgical editing. |
-| **Compiled Packs** | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | 4 | Recommended default. Preserves sequence while reducing file count and grouping reports by conceptual arc. |
-| **Omnibus** | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | 1 | Best for archival, local search, or strong long-context systems that perform well with large single-file corpora. |
+| Pack | Location | Files | Verified Size | Best Use |
+|---|---|---:|---|---|
+| **By Report** | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | 13 | `827 KB` total (`48–85 KB` each) | Canonical source authority. Highest traceability for report-level citations, selective upload, or surgical editing. |
+| **Compiled Packs** | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | 4 | `832 KB` total (Vol. 1: `173 KB`, Vol. 2: `192 KB`, Vol. 3: `170 KB`, Vol. 4: `297 KB`) | Recommended default. Preserves sequence while reducing file count and grouping reports by conceptual arc. |
+| **Omnibus** | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | 1 | `832 KB` | Best for archival, local search, or strong long-context systems that handle single-file corpora well. |
 
-Most users should start with the **compiled packs**. They preserve the canon’s structure while avoiding both extremes: thirteen separate report files or one very large omnibus file.
-
----
-
-## How To Use It
-
-For a model-facing setup, upload the compiled packs first. Then add individual source reports only when a workflow needs high-resolution citation, report-specific retrieval, or direct editing against a canonical unit.
-
-A useful system instruction for AI/RAG use:
-
-```text
-Use Stunspot’s Guide to Macroeconomics as a model-facing macro-financial knowledge canon. Treat the source reports as the canonical units. Use compiled packs as convenience bundles and the omnibus as a whole-corpus reference. Preserve report codes A-M and Canon Artifact IDs (A-ONT through M-STR) when citing or routing across the canon. Hold Tier 1 framing (A-ONT, B-LIQ, C-REG) silently backstage and activate only the 1-3 Tier 2/Tier 3 lenses earned by the question. Distinguish monetary, liquidity, fiscal, banking, market, narrative, diagnostic, and strategy layers. When answering, prefer regime-aware causal explanations and verified balance-sheet math over isolated indicator commentary. Flag uncertainty, stale data risk, and source limitations when applying the canon to current events or investment-sensitive decisions.
-```
-
-This canon is not a live data feed, investment recommendation system, or substitute for professional financial advice. Use it to improve structure, vocabulary, reasoning, and diagnostic discipline; verify current facts and high-impact claims against live sources before acting.
+Most users should start with the **compiled packs**. See [Knowledge Packs](./docs/knowledge-packs.md) for per-report sizes and selection guidance.
 
 ---
 
-## Metadata
+## Evidence, Limitations, and Scope
 
-- Version: **1.1**
-- Release date: **2026-12-22** (initial v1.0 release: **2026-06-27**)
-- Source reports: **13**
-- Operational Canon Artifact IDs: **13** (`A-ONT` through `M-STR`, unified in Report M)
-- Compiled packs: **4**
-- Omnibus files: **1**
-- License: **Creative Commons Attribution 4.0 International (CC BY 4.0)**
-- DOI: **10.5281/zenodo.21039281**
-- Author: **Sam “stunspot” Walker / Collaborative Dynamics**
+This canon was constructed through AI-assisted Deep Research synthesis using GPT and Gemini Deep Research, followed by a **v1.1** reconciliation, notation-standardization, citation-cleaning, and deterministic pack-compilation pass. That method enables broad macro-financial synthesis; it does not make every claim timeless, empirically exhaustive, or applicable to every economy or market structure.
 
-GitHub: https://github.com/Stunspot/stunspots-guide-to-macroeconomics  
-Pages: https://stunspot.github.io/stunspots-guide-to-macroeconomics/
+- **What `v1.1` guarantees:** All 13 planned source reports (`A`–`M`), 13 unified Canon Artifact IDs (`A-ONT`–`M-STR`), 4 deterministically compiled volume packs, 1 complete omnibus, manifests, and public navigation files are present, structurally aligned, and verified for verbatim pack parity and LF line-ending hygiene.
+- **What `v1.1` does not claim:** It is not a claim of independently verified empirical accuracy for every model or historical figure, predictive market performance, benchmarked model lift, or suitability for any specific portfolio, balance sheet, or trading decision.
+- **Reality wins:** Macroeconomic regimes, central-bank facilities, balance-sheet rules, and market structures evolve continuously. When current official data releases, central-bank operations, market pricing, or primary sources contradict the canon, current reality wins and the canon should be corrected.
+- **Non-advice boundary:** *Stunspot’s Guide to Macroeconomics* is **not investment, trading, tax, legal, or financial advice**, and it is **not a live market-data feed**. Verify current macroeconomic data, policy releases, accounting and regulatory rules, and consult qualified financial, treasury, tax, or legal advisors before acting on capital or market-sensitive decisions.
+
+If you find an error, formula mismatch, or source-quality gap, please [open a correction or source-quality issue](https://github.com/Stunspot/stunspots-guide-to-macroeconomics/issues/new/choose) with the affected report, passage, and supporting primary evidence.
+
+---
+
+## Citation, License, and Support
+
+- **Release:** Version **1.1** (2026-12-22; initial v1.0 release: 2026-06-27) · [Latest Release](https://github.com/Stunspot/stunspots-guide-to-macroeconomics/releases/latest) · [Release Status](./STATUS.md) · [Manifest](./MANIFEST.md)
+- **Inventory:** **13** source reports (`A`–`M`), **13** operational Canon Artifact IDs (`A-ONT`–`M-STR`), **4** compiled packs, **1** omnibus
+- **Author:** **Sam “stunspot” Walker / Collaborative Dynamics**
+- **DOI and Archive:** [10.5281/zenodo.21039281](https://doi.org/10.5281/zenodo.21039281) · [Citation metadata (`CITATION.cff`)](./CITATION.cff)
+- **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE.md). Provided as-is for educational, research, design, AI/RAG, and reference use.
+- **Project Links and Governance:** [GitHub repository](https://github.com/Stunspot/stunspots-guide-to-macroeconomics) · [GitHub Pages site](https://stunspot.github.io/stunspots-guide-to-macroeconomics/) · [Support](./SUPPORT.md) · [Security](./SECURITY.md) · [Contributing](./CONTRIBUTING.md)
