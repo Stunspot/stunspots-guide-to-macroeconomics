@@ -613,7 +613,7 @@ With the monetary ontology and structural hierarchy established in Report A, the
 - Basel Committee on Banking Supervision (BCBS) (2013). *Basel III: The Liquidity Coverage Ratio and Liquidity Risk Monitoring Tools*. Bank for International Settlements.
 - Basel Committee on Banking Supervision (BCBS) (2014). *Basel III: The Net Stable Funding Ratio*. Bank for International Settlements.
 - Basel Committee on Banking Supervision (BCBS) (2014). *Basel III Leverage Ratio Framework and Disclosure Requirements*. Bank for International Settlements.
-- Board of Governors of the Federal Reserve System, FDIC, & OCC (2025). *Regulatory Capital Rule: Modifications to the Enhanced Supplementary Leverage Ratio Standards for U.S. Global Systemically Important Bank Holding Companies* (Final Rule, effective April 1, 2026).
+- Board of Governors of the Federal Reserve System, FDIC, & OCC (2025). *Regulatory Capital Rule: Modifications to the Enhanced Supplementary Leverage Ratio Standards for U.S. Global Systemically Important Bank Holding Companies* (Final Rule, effective April 1, 2026). *Federal Register*, Vol. 90, No. 228, December 1, 2025.
 - Afonso, G., Cisternas, G., & Riordan, W. (2024). "Who Is Borrowing and Lending in the Eurodollar and Selected Deposit Markets?" *Liberty Street Economics*, Federal Reserve Bank of New York, May 13, 2024.
 - Fleming, M. J., & Klagge, N. J. (2010). "The Federal Reserve's Foreign Exchange Swap Lines." *Current Issues in Economics and Finance*, 16(4), Federal Reserve Bank of New York.
 - International Monetary Fund (IMF) (2025). *Currency Composition of Official Foreign Exchange Reserves (COFER): Updates on the Implementation of Imputation Procedure of Unallocated Portion* (BOPCOM 25/22).
@@ -932,7 +932,7 @@ With static monetary ontology (`A-ONT`) and kinetic liquidity plumbing (`B-LIQ`)
 - Duffie, D. (2020). "Still the World's Safe Haven? Redesigning the U.S. Treasury Market After the COVID-19 Crisis." *Hutchins Center Working Paper* No. 62, Brookings Institution.
 - Kim, S.-J., & Shin, H. S. (2023). "Theory of Supply Chains: A Working Capital Approach." *BIS Working Paper* No. 1070.
 - Barth, D., Beltran, D. O., Hoops, M., Kahn, R. J., Liu, E., & Perozek, M. G. (2025). "The Cross-Border Trail of the Treasury Basis Trade." *FEDS Notes*, Board of Governors of the Federal Reserve System, October 15, 2025.
-- Securities and Exchange Commission (SEC) (2025). *Extension of Compliance Dates for Standards for Covered Clearing Agencies for U.S. Treasury Securities and Application of the Broker-Dealer Customer Protection Rule With Respect to U.S. Treasury Securities* (Release No. 34-102487, February 25, 2025).
+- Securities and Exchange Commission (SEC) (2025). *Extension of Compliance Dates for Standards for Covered Clearing Agencies for U.S. Treasury Securities and Application of the Broker-Dealer Customer Protection Rule With Respect to U.S. Treasury Securities* (Release No. 34-102487, February 25, 2025). U.S. Securities and Exchange Commission / *Federal Register*.
 - Federal Reserve Bank of New York (2025). *FAQs: Standing Repo Facility Operations* (updated December 10, 2025, removing aggregate operational limit).
 - Financial Stability Board (FSB) (2025). *Global Monitoring Report on Non-Bank Financial Intermediation 2025*. Financial Stability Board.
 - Financial Stability Board (FSB) (2026). *Global Monitoring Report on Nonbank Financial Intermediation 2026*. Financial Stability Board.
@@ -1677,10 +1677,11 @@ Central bank operating losses, deferred assets, and emergency sovereign bond bac
 - Clouse, J. A., Infante, S., & Senyuz, Z. (2025). "Market-Based Indicators on the Road to Ample Reserves." *FEDS Notes*, Board of Governors of the Federal Reserve System, January 31, 2025.
 - European Central Bank (ECB) (2022). *The Transmission Protection Instrument (TPI)*. ECB Press Release, July 21, 2022.
 - European Central Bank (ECB) (2024). *Changes to the Operational Framework for Implementing Monetary Policy*. ECB Governing Council Statement, March 13, 2024.
-- Bank of England (2025). *The Bank of England's Market Operations Guide and Transition to a Repo-Led Sterling Monetary Framework*. Bank of England.
+- Bank of England. (2024). *Transitioning to a Repo-Led Operating Framework* (Discussion Paper, December 2024). Bank of England.
+- Bank of England. (2025). *Bank of England Market Operations Guide*. Bank of England.
 - Pinter, G. (2023). "An Anatomy of the 2022 Gilt Market Crisis." *Bank of England Staff Working Paper* No. 1019.
 - Bank of Japan (2024). *Changes in the Monetary Policy Framework* (Exit from Negative Interest Rate Policy and Yield Curve Control). Bank of Japan Policy Statement, March 19, 2024.
-- Gabriel, R. D., Li, Z., & Uppal, A. (2025). "The Deposit Franchise and the Risk-Taking Channel of Monetary Policy." *Working Paper*.
+- Gabriel, R. D., Li, Z., & Uppal, A. (2025). "The Deposit Franchise and the Risk-Taking Channel of Monetary Policy." *Working Paper*, Federal Reserve Board / Imperial College London.
 - Arseneau, D. M., Klee, E. C., Kotidis, A., & Siemer, M. (2025). "The Federal Reserve's Response to the 2023 Banking Turmoil: The Bank Term Funding Program." *Finance and Economics Discussion Series (FEDS)* No. 2025-099, Board of Governors of the Federal Reserve System.
 - Stella, P. (1997). "Do Central Banks Need Capital?" *IMF Working Paper* No. WP/97/83.
 - Bell, S., Chui, M., Gomes, T., Moser-Boehm, P., & Pierres Tejada, A. (2023). "Why Are Central Banks Reporting Losses? Does It Matter?" *BIS Bulletin* No. 68.
@@ -1719,13 +1720,13 @@ During macro-financial crises, these contingent liabilities rapidly migrate onto
 | Balance-Sheet Classification | Component | Core Macro-Financial Mechanism | Key Risk Factors |
 | :---- | :---- | :---- | :---- |
 | **Sovereign Assets** | **Taxation Authority** | Conversion of coercive state power into domestic-currency revenues. | Shrinking tax base, rising informal economy, tax evasion. |
-|  | **Monetary Privileges** | Seigniorage and the power to issue the settlement asset. | Loss of reserve-currency status, inflation. |
-|  | **Tangible Assets** | Public lands, mineral reserves, state-owned enterprises (SOEs). | Resource depletion, commodity price shocks, mismanagement. |
-|  | **Institutional Assets** | Administrative capacity, legal systems, societal trust. | Political fragmentation, institutional decay. |
+| **Sovereign Assets** | **Monetary Privileges** | Seigniorage and the power to issue the settlement asset. | Loss of reserve-currency status, inflation. |
+| **Sovereign Assets** | **Tangible Assets** | Public lands, mineral reserves, state-owned enterprises (SOEs). | Resource depletion, commodity price shocks, mismanagement. |
+| **Sovereign Assets** | **Institutional Assets** | Administrative capacity, legal systems, societal trust. | Political fragmentation, institutional decay. |
 | **Sovereign Liabilities** | **Explicit Financial Debt** | Marketable securities (Treasury bills, notes, bonds). | Rollover risk, sudden stop of capital, yield spikes. |
-|  | **Monetary Liabilities** | Physical cash and interest-bearing bank reserves. | Interest rate hikes on central bank reserves. |
-|  | **Implicit Welfare Claims** | Pay-as-you-go pensions and healthcare programs. | Demographic aging, healthcare cost disease. |
-|  | **Contingent Guarantees** | Deposit insurance, bank bailouts, subnational support. | Systemic financial crises, subnational defaults. |
+| **Sovereign Liabilities** | **Monetary Liabilities** | Physical cash and interest-bearing bank reserves. | Interest rate hikes on central bank reserves. |
+| **Sovereign Liabilities** | **Implicit Welfare Claims** | Pay-as-you-go pensions and healthcare programs. | Demographic aging, healthcare cost disease. |
+| **Sovereign Liabilities** | **Contingent Guarantees** | Deposit insurance, bank bailouts, subnational support. | Systemic financial crises, subnational defaults. |
 
 This balance-sheet structure reveals that sovereign credibility is not a static accounting identity. It is a dynamic state of institutional trust. If the state's total liabilities (explicit, implicit, and contingent) outpace the long-term extraction capacity of its asset base, the credibility of its entire financial system begins to degrade.
 
@@ -1781,14 +1782,14 @@ Treasury issuance is not a simple administrative financing operation. It is a cr
 | Debt Variable | Portfolio Component | Macro-Financial System Role | Solvency and Liquidity Risks |
 | :---- | :---- | :---- | :---- |
 | **Maturity Profile** | **Short-Term (Bills)** | High money-likeness; preferred by cash-pools; pricing closely tracks policy rates. | High rollover risk; exposes interest costs to immediate monetary tightening. |
-|  | **Long-Term (Notes/Bonds)** | Anchor of risk-free benchmark curve; matches pension/insurance liabilities. | Exposes treasury to term premium shocks; can trigger auction failures. |
+| **Maturity Profile** | **Long-Term (Notes/Bonds)** | Anchor of risk-free benchmark curve; matches pension/insurance liabilities. | Exposes treasury to term premium shocks; can trigger auction failures. |
 | **Currency** | **Domestic Currency** | Retains monetary sovereignty; redeemable through central bank reserve creation. | Inflation risk; currency depreciation if issued in excess. |
-|  | **Foreign Currency** | Attracts international capital; bypasses domestic inflation fears. | Direct default risk; unhedged exchange-rate depreciation risk. |
+| **Currency** | **Foreign Currency** | Attracts international capital; bypasses domestic inflation fears. | Direct default risk; unhedged exchange-rate depreciation risk. |
 | **Indexation** | **Fixed-Rate Securities** | Predictable debt-service schedule; inflated away during price surges. | High real interest expense if inflation falls below expectations. |
-|  | **Inflation-Linked (TIPS)** | Protects real purchasing power; reduces initial nominal yield. | Direct indexation of principal to CPI; raises liabilities during price spikes. |
+| **Indexation** | **Inflation-Linked (TIPS)** | Protects real purchasing power; reduces initial nominal yield. | Direct indexation of principal to CPI; raises liabilities during price spikes. |
 | **Investor Base** | **Domestic Banks** | Captive buyer base; strengthens sovereign-bank doom loop. | Exposes banking system to sovereign mark-to-market losses. |
-|  | **Foreign Investors** | Deepens capital pool; reduces domestic crowding out; lowers yields. | High volatility; risk of sudden stop or capital flight during crises. |
-|  | **Central Bank (SOMA)** | Suppresses yields; shortens consolidated maturity via reserve expansion. | Monetization risk; fuels inflation; limits monetary policy space. |
+| **Investor Base** | **Foreign Investors** | Deepens capital pool; reduces domestic crowding out; lowers yields. | High volatility; risk of sudden stop or capital flight during crises. |
+| **Investor Base** | **Central Bank (SOMA)** | Suppresses yields; shortens consolidated maturity via reserve expansion. | Monetization risk; fuels inflation; limits monetary policy space. |
 
 Treasuries manage these debt variables through structured auction calendars, issuing debt via a primary dealer system. Primary dealers are required to submit competitive bids in every treasury auction for at least their pro-rata share of the offered amount, ensuring complete coverage. This primary dealer system acts as a key intermediary, absorbing treasury supply and distributing it to the broader financial system.
 
@@ -2402,8 +2403,8 @@ Conversely, tax collection and Treasury debt issuance drain bank deposits and co
 - Congressional Budget Office. (2025). *The Budget and Economic Outlook: 2025 to 2035*. Congressional Budget Office.
 - Eichengreen, B., & Mody, A. (2004). "Do Collective Action Clauses Raise Borrowing Costs?" *Economic Journal*, 114(495), 247–264.
 - Farhi, E., & Tirole, J. (2018). "Deadly Embrace: Sovereign and Financial Balance Sheets Doom Loops." *Review of Economic Studies*, 85(3), 1781–1823.
-- International Monetary Fund. (2018). *Managing Sovereign Debt and the Sovereign-Bank Nexus*. IMF Departmental Paper.
-- International Monetary Fund. (2022). *Review of the Debt Sustainability Framework for Market Access Countries*. IMF Policy Paper.
+- Dell'Ariccia, G., Ferreira, C., Jenkinson, N., Laeven, L., Martin, A., Minoiu, C., & Popov, A. (2018). *Managing the Sovereign-Bank Nexus*. IMF Departmental Paper No. 18/16, International Monetary Fund.
+- International Monetary Fund. (2021). *Review of the Debt Sustainability Framework for Market Access Countries*. IMF Policy Paper No. 2021/003, International Monetary Fund.
 - Organisation for Economic Co-operation and Development. (2024). *Fiscal Sustainability of Health Systems: How to Finance More Resilient Health Systems When Money Is Tight?* OECD Publishing.
 - Reinhart, C. M., & Sbrancia, M. B. (2015). "The Liquidation of Government Debt." *Economic Policy*, 30(82), 291–333.
 - Rojas, L. E., & Thaler, D. (2024). "The Bright Side of the Doom Loop: Banks' Sovereign Exposure and Default Incentives." *European Economic Review*, 170, 104876.
@@ -3502,9 +3503,9 @@ Report H will pick up where this report ends: asset pricing regimes are not dome
 - Campbell, J. Y., Pflueger, C. E., & Viceira, L. M. (2020). "Macroeconomic Drivers of Bond and Equity Risks." *Journal of Political Economy*, 128(8), 3148–3185.
 - Campbell, J. Y., Pflueger, C. E., & Viceira, L. M. (2026). "Bond-Stock Comovements." *Annual Review of Financial Economics*, 18, 285–309.
 - Du, W., Tepper, A., & Verdelhan, A. (2018). "Deviations from Covered Interest Rate Parity." *Journal of Finance*, 73(3), 915–957.
-- European Central Bank. (2019). *Cross-Currency Swaps and Covered Interest Parity Deviations*. ECB Occasional Paper Series, No. 228.
+- Brophy, T., Herrala, N., Jurado, R., Katsalirou, I., Le Quéau, L., Lizarazo, C., & O'Donnell, S. (2019). "Role of cross currency swap markets in funding and investment decisions." *ECB Occasional Paper Series*, No. 228, European Central Bank.
 - Federal Reserve Board. (2025). *Financial Stability Report*. Board of Governors of the Federal Reserve System.
-- Financial Stability Board. (2025). *Vulnerabilities in Commercial Real Estate Markets*. Financial Stability Board.
+- Financial Stability Board. (2025). *Vulnerabilities in Non-bank Commercial Real Estate Investors*. Financial Stability Board.
 - Hull, J. C. (2022). *Options, Futures, and Other Derivatives* (11th ed.). Pearson.
 - Sushko, V., & Turner, G. (2018). "The Implications of Passive Investing for Securities Markets." *BIS Quarterly Review*, March 2018, 113–131.
 
@@ -3668,7 +3669,7 @@ Modern financial statecraft utilizes layered coercion, moving far beyond simple 
 
 ### The Shadow Fleet and Sanctions Blowback
 
-The aggressive deployment of sanctions has catalyzed the creation of sophisticated evasion infrastructure. In response to Western price caps and shipping bans, Russia and other sanctioned entities assembled a massive "shadow fleet" of aging vessels operating outside the official P&I insurance network. By early 2026, the European Union’s 20th sanctions package specifically targeted over 640 of these vessels, attempting to restrict their access to ports, financing, and technical assistance.
+The aggressive deployment of sanctions has catalyzed the creation of sophisticated evasion infrastructure. In response to Western price caps and shipping bans, Russia and other sanctioned entities assembled a massive "shadow fleet" of aging vessels operating outside the official P&I insurance network. In April 2026, the European Union’s 20th sanctions package designated 632 shadow-fleet vessels (with subsequent designations later in 2026), attempting to restrict their access to ports, financing, and technical assistance.
 
 However, weaponized interdependence generates inevitable geopolitical blowback. The unprecedented freezing of over $300 billion in Russian central bank reserves in 2022 fundamentally altered the risk calculus for sovereign wealth managers globally. It demonstrated unequivocally that fiat reserves held in foreign jurisdictions are not risk-free sovereign assets, but conditional permissions granted by the hegemon. This realization has accelerated structural defense mechanisms, notably the massive accumulation of physical, domestically stored gold by non-aligned central banks, pushing gold to nearly 19% of global official reserves by 2025.
 
@@ -4402,13 +4403,13 @@ As capital scarcity coordinates a leaner, more disciplined technology ecosystem,
 
 ## Primary Anchor Bibliography
 
-- Carta. (2025). *State of Private Markets: Q4 2024 and Startup Shutdowns Report*. Carta Insights.
+- Carta. (2025). *State of Private Markets: Q4 2024*. Carta Insights.
 - Ewens, M., Nanda, R., & Rhodes-Kropf, M. (2018). "Cost of Experimentation and the Evolution of Venture Capital." *Journal of Financial Economics*, 128(3), 422–442.
 - Gompers, P. A., Gornall, W., Kaplan, S. N., & Strebulaev, I. A. (2020). "How Do Venture Capitalists Make Decisions?" *Journal of Financial Economics*, 135(1), 169–190.
 - Gornall, W., & Strebulaev, I. A. (2020). "Squaring Venture Capital Valuations with Reality." *Journal of Financial Economics*, 135(1), 120–143.
 - Kaplan, S. N., & Lerner, J. (2016). "Venture Capital Data: Opportunities and Challenges." *NBER Working Paper*, No. 22500.
 - PitchBook & National Venture Capital Association. (2026). *PitchBook-NVCA Venture Monitor*. PitchBook Data.
-- World Economic Forum. (2026). *The Future of Venture Capital and Innovation Finance*. World Economic Forum.
+- World Economic Forum. (2026). *The Future of Venture Capital: Unlocking Liquidity and Growth*. World Economic Forum.
 
 ---
 

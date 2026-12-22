@@ -520,8 +520,8 @@ Report H will pick up where this report ends: asset pricing regimes are not dome
 - Campbell, J. Y., Pflueger, C. E., & Viceira, L. M. (2020). "Macroeconomic Drivers of Bond and Equity Risks." *Journal of Political Economy*, 128(8), 3148–3185.
 - Campbell, J. Y., Pflueger, C. E., & Viceira, L. M. (2026). "Bond-Stock Comovements." *Annual Review of Financial Economics*, 18, 285–309.
 - Du, W., Tepper, A., & Verdelhan, A. (2018). "Deviations from Covered Interest Rate Parity." *Journal of Finance*, 73(3), 915–957.
-- European Central Bank. (2019). *Cross-Currency Swaps and Covered Interest Parity Deviations*. ECB Occasional Paper Series, No. 228.
+- Brophy, T., Herrala, N., Jurado, R., Katsalirou, I., Le Quéau, L., Lizarazo, C., & O'Donnell, S. (2019). "Role of cross currency swap markets in funding and investment decisions." *ECB Occasional Paper Series*, No. 228, European Central Bank.
 - Federal Reserve Board. (2025). *Financial Stability Report*. Board of Governors of the Federal Reserve System.
-- Financial Stability Board. (2025). *Vulnerabilities in Commercial Real Estate Markets*. Financial Stability Board.
+- Financial Stability Board. (2025). *Vulnerabilities in Non-bank Commercial Real Estate Investors*. Financial Stability Board.
 - Hull, J. C. (2022). *Options, Futures, and Other Derivatives* (11th ed.). Pearson.
 - Sushko, V., & Turner, G. (2018). "The Implications of Passive Investing for Securities Markets." *BIS Quarterly Review*, March 2018, 113–131.

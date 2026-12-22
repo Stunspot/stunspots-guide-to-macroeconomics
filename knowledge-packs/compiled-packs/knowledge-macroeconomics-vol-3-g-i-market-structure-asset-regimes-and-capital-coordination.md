@@ -530,9 +530,9 @@ Report H will pick up where this report ends: asset pricing regimes are not dome
 - Campbell, J. Y., Pflueger, C. E., & Viceira, L. M. (2020). "Macroeconomic Drivers of Bond and Equity Risks." *Journal of Political Economy*, 128(8), 3148–3185.
 - Campbell, J. Y., Pflueger, C. E., & Viceira, L. M. (2026). "Bond-Stock Comovements." *Annual Review of Financial Economics*, 18, 285–309.
 - Du, W., Tepper, A., & Verdelhan, A. (2018). "Deviations from Covered Interest Rate Parity." *Journal of Finance*, 73(3), 915–957.
-- European Central Bank. (2019). *Cross-Currency Swaps and Covered Interest Parity Deviations*. ECB Occasional Paper Series, No. 228.
+- Brophy, T., Herrala, N., Jurado, R., Katsalirou, I., Le Quéau, L., Lizarazo, C., & O'Donnell, S. (2019). "Role of cross currency swap markets in funding and investment decisions." *ECB Occasional Paper Series*, No. 228, European Central Bank.
 - Federal Reserve Board. (2025). *Financial Stability Report*. Board of Governors of the Federal Reserve System.
-- Financial Stability Board. (2025). *Vulnerabilities in Commercial Real Estate Markets*. Financial Stability Board.
+- Financial Stability Board. (2025). *Vulnerabilities in Non-bank Commercial Real Estate Investors*. Financial Stability Board.
 - Hull, J. C. (2022). *Options, Futures, and Other Derivatives* (11th ed.). Pearson.
 - Sushko, V., & Turner, G. (2018). "The Implications of Passive Investing for Securities Markets." *BIS Quarterly Review*, March 2018, 113–131.
 
@@ -696,7 +696,7 @@ Modern financial statecraft utilizes layered coercion, moving far beyond simple 
 
 ### The Shadow Fleet and Sanctions Blowback
 
-The aggressive deployment of sanctions has catalyzed the creation of sophisticated evasion infrastructure. In response to Western price caps and shipping bans, Russia and other sanctioned entities assembled a massive "shadow fleet" of aging vessels operating outside the official P&I insurance network. By early 2026, the European Union’s 20th sanctions package specifically targeted over 640 of these vessels, attempting to restrict their access to ports, financing, and technical assistance.
+The aggressive deployment of sanctions has catalyzed the creation of sophisticated evasion infrastructure. In response to Western price caps and shipping bans, Russia and other sanctioned entities assembled a massive "shadow fleet" of aging vessels operating outside the official P&I insurance network. In April 2026, the European Union’s 20th sanctions package designated 632 shadow-fleet vessels (with subsequent designations later in 2026), attempting to restrict their access to ports, financing, and technical assistance.
 
 However, weaponized interdependence generates inevitable geopolitical blowback. The unprecedented freezing of over $300 billion in Russian central bank reserves in 2022 fundamentally altered the risk calculus for sovereign wealth managers globally. It demonstrated unequivocally that fiat reserves held in foreign jurisdictions are not risk-free sovereign assets, but conditional permissions granted by the hegemon. This realization has accelerated structural defense mechanisms, notably the massive accumulation of physical, domestically stored gold by non-aligned central banks, pushing gold to nearly 19% of global official reserves by 2025.
 
@@ -1430,10 +1430,10 @@ As capital scarcity coordinates a leaner, more disciplined technology ecosystem,
 
 ## Primary Anchor Bibliography
 
-- Carta. (2025). *State of Private Markets: Q4 2024 and Startup Shutdowns Report*. Carta Insights.
+- Carta. (2025). *State of Private Markets: Q4 2024*. Carta Insights.
 - Ewens, M., Nanda, R., & Rhodes-Kropf, M. (2018). "Cost of Experimentation and the Evolution of Venture Capital." *Journal of Financial Economics*, 128(3), 422–442.
 - Gompers, P. A., Gornall, W., Kaplan, S. N., & Strebulaev, I. A. (2020). "How Do Venture Capitalists Make Decisions?" *Journal of Financial Economics*, 135(1), 169–190.
 - Gornall, W., & Strebulaev, I. A. (2020). "Squaring Venture Capital Valuations with Reality." *Journal of Financial Economics*, 135(1), 120–143.
 - Kaplan, S. N., & Lerner, J. (2016). "Venture Capital Data: Opportunities and Challenges." *NBER Working Paper*, No. 22500.
 - PitchBook & National Venture Capital Association. (2026). *PitchBook-NVCA Venture Monitor*. PitchBook Data.
-- World Economic Forum. (2026). *The Future of Venture Capital and Innovation Finance*. World Economic Forum.
+- World Economic Forum. (2026). *The Future of Venture Capital: Unlocking Liquidity and Growth*. World Economic Forum.

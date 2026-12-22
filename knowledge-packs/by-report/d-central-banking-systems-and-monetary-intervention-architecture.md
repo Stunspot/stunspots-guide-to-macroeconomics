@@ -358,10 +358,11 @@ Central bank operating losses, deferred assets, and emergency sovereign bond bac
 - Clouse, J. A., Infante, S., & Senyuz, Z. (2025). "Market-Based Indicators on the Road to Ample Reserves." *FEDS Notes*, Board of Governors of the Federal Reserve System, January 31, 2025.
 - European Central Bank (ECB) (2022). *The Transmission Protection Instrument (TPI)*. ECB Press Release, July 21, 2022.
 - European Central Bank (ECB) (2024). *Changes to the Operational Framework for Implementing Monetary Policy*. ECB Governing Council Statement, March 13, 2024.
-- Bank of England (2025). *The Bank of England's Market Operations Guide and Transition to a Repo-Led Sterling Monetary Framework*. Bank of England.
+- Bank of England. (2024). *Transitioning to a Repo-Led Operating Framework* (Discussion Paper, December 2024). Bank of England.
+- Bank of England. (2025). *Bank of England Market Operations Guide*. Bank of England.
 - Pinter, G. (2023). "An Anatomy of the 2022 Gilt Market Crisis." *Bank of England Staff Working Paper* No. 1019.
 - Bank of Japan (2024). *Changes in the Monetary Policy Framework* (Exit from Negative Interest Rate Policy and Yield Curve Control). Bank of Japan Policy Statement, March 19, 2024.
-- Gabriel, R. D., Li, Z., & Uppal, A. (2025). "The Deposit Franchise and the Risk-Taking Channel of Monetary Policy." *Working Paper*.
+- Gabriel, R. D., Li, Z., & Uppal, A. (2025). "The Deposit Franchise and the Risk-Taking Channel of Monetary Policy." *Working Paper*, Federal Reserve Board / Imperial College London.
 - Arseneau, D. M., Klee, E. C., Kotidis, A., & Siemer, M. (2025). "The Federal Reserve's Response to the 2023 Banking Turmoil: The Bank Term Funding Program." *Finance and Economics Discussion Series (FEDS)* No. 2025-099, Board of Governors of the Federal Reserve System.
 - Stella, P. (1997). "Do Central Banks Need Capital?" *IMF Working Paper* No. WP/97/83.
 - Bell, S., Chui, M., Gomes, T., Moser-Boehm, P., & Pierres Tejada, A. (2023). "Why Are Central Banks Reporting Losses? Does It Matter?" *BIS Bulletin* No. 68.

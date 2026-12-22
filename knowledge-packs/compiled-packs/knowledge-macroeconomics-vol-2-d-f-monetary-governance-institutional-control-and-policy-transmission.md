@@ -368,10 +368,11 @@ Central bank operating losses, deferred assets, and emergency sovereign bond bac
 - Clouse, J. A., Infante, S., & Senyuz, Z. (2025). "Market-Based Indicators on the Road to Ample Reserves." *FEDS Notes*, Board of Governors of the Federal Reserve System, January 31, 2025.
 - European Central Bank (ECB) (2022). *The Transmission Protection Instrument (TPI)*. ECB Press Release, July 21, 2022.
 - European Central Bank (ECB) (2024). *Changes to the Operational Framework for Implementing Monetary Policy*. ECB Governing Council Statement, March 13, 2024.
-- Bank of England (2025). *The Bank of England's Market Operations Guide and Transition to a Repo-Led Sterling Monetary Framework*. Bank of England.
+- Bank of England. (2024). *Transitioning to a Repo-Led Operating Framework* (Discussion Paper, December 2024). Bank of England.
+- Bank of England. (2025). *Bank of England Market Operations Guide*. Bank of England.
 - Pinter, G. (2023). "An Anatomy of the 2022 Gilt Market Crisis." *Bank of England Staff Working Paper* No. 1019.
 - Bank of Japan (2024). *Changes in the Monetary Policy Framework* (Exit from Negative Interest Rate Policy and Yield Curve Control). Bank of Japan Policy Statement, March 19, 2024.
-- Gabriel, R. D., Li, Z., & Uppal, A. (2025). "The Deposit Franchise and the Risk-Taking Channel of Monetary Policy." *Working Paper*.
+- Gabriel, R. D., Li, Z., & Uppal, A. (2025). "The Deposit Franchise and the Risk-Taking Channel of Monetary Policy." *Working Paper*, Federal Reserve Board / Imperial College London.
 - Arseneau, D. M., Klee, E. C., Kotidis, A., & Siemer, M. (2025). "The Federal Reserve's Response to the 2023 Banking Turmoil: The Bank Term Funding Program." *Finance and Economics Discussion Series (FEDS)* No. 2025-099, Board of Governors of the Federal Reserve System.
 - Stella, P. (1997). "Do Central Banks Need Capital?" *IMF Working Paper* No. WP/97/83.
 - Bell, S., Chui, M., Gomes, T., Moser-Boehm, P., & Pierres Tejada, A. (2023). "Why Are Central Banks Reporting Losses? Does It Matter?" *BIS Bulletin* No. 68.
@@ -410,13 +411,13 @@ During macro-financial crises, these contingent liabilities rapidly migrate onto
 | Balance-Sheet Classification | Component | Core Macro-Financial Mechanism | Key Risk Factors |
 | :---- | :---- | :---- | :---- |
 | **Sovereign Assets** | **Taxation Authority** | Conversion of coercive state power into domestic-currency revenues. | Shrinking tax base, rising informal economy, tax evasion. |
-|  | **Monetary Privileges** | Seigniorage and the power to issue the settlement asset. | Loss of reserve-currency status, inflation. |
-|  | **Tangible Assets** | Public lands, mineral reserves, state-owned enterprises (SOEs). | Resource depletion, commodity price shocks, mismanagement. |
-|  | **Institutional Assets** | Administrative capacity, legal systems, societal trust. | Political fragmentation, institutional decay. |
+| **Sovereign Assets** | **Monetary Privileges** | Seigniorage and the power to issue the settlement asset. | Loss of reserve-currency status, inflation. |
+| **Sovereign Assets** | **Tangible Assets** | Public lands, mineral reserves, state-owned enterprises (SOEs). | Resource depletion, commodity price shocks, mismanagement. |
+| **Sovereign Assets** | **Institutional Assets** | Administrative capacity, legal systems, societal trust. | Political fragmentation, institutional decay. |
 | **Sovereign Liabilities** | **Explicit Financial Debt** | Marketable securities (Treasury bills, notes, bonds). | Rollover risk, sudden stop of capital, yield spikes. |
-|  | **Monetary Liabilities** | Physical cash and interest-bearing bank reserves. | Interest rate hikes on central bank reserves. |
-|  | **Implicit Welfare Claims** | Pay-as-you-go pensions and healthcare programs. | Demographic aging, healthcare cost disease. |
-|  | **Contingent Guarantees** | Deposit insurance, bank bailouts, subnational support. | Systemic financial crises, subnational defaults. |
+| **Sovereign Liabilities** | **Monetary Liabilities** | Physical cash and interest-bearing bank reserves. | Interest rate hikes on central bank reserves. |
+| **Sovereign Liabilities** | **Implicit Welfare Claims** | Pay-as-you-go pensions and healthcare programs. | Demographic aging, healthcare cost disease. |
+| **Sovereign Liabilities** | **Contingent Guarantees** | Deposit insurance, bank bailouts, subnational support. | Systemic financial crises, subnational defaults. |
 
 This balance-sheet structure reveals that sovereign credibility is not a static accounting identity. It is a dynamic state of institutional trust. If the state's total liabilities (explicit, implicit, and contingent) outpace the long-term extraction capacity of its asset base, the credibility of its entire financial system begins to degrade.
 
@@ -472,14 +473,14 @@ Treasury issuance is not a simple administrative financing operation. It is a cr
 | Debt Variable | Portfolio Component | Macro-Financial System Role | Solvency and Liquidity Risks |
 | :---- | :---- | :---- | :---- |
 | **Maturity Profile** | **Short-Term (Bills)** | High money-likeness; preferred by cash-pools; pricing closely tracks policy rates. | High rollover risk; exposes interest costs to immediate monetary tightening. |
-|  | **Long-Term (Notes/Bonds)** | Anchor of risk-free benchmark curve; matches pension/insurance liabilities. | Exposes treasury to term premium shocks; can trigger auction failures. |
+| **Maturity Profile** | **Long-Term (Notes/Bonds)** | Anchor of risk-free benchmark curve; matches pension/insurance liabilities. | Exposes treasury to term premium shocks; can trigger auction failures. |
 | **Currency** | **Domestic Currency** | Retains monetary sovereignty; redeemable through central bank reserve creation. | Inflation risk; currency depreciation if issued in excess. |
-|  | **Foreign Currency** | Attracts international capital; bypasses domestic inflation fears. | Direct default risk; unhedged exchange-rate depreciation risk. |
+| **Currency** | **Foreign Currency** | Attracts international capital; bypasses domestic inflation fears. | Direct default risk; unhedged exchange-rate depreciation risk. |
 | **Indexation** | **Fixed-Rate Securities** | Predictable debt-service schedule; inflated away during price surges. | High real interest expense if inflation falls below expectations. |
-|  | **Inflation-Linked (TIPS)** | Protects real purchasing power; reduces initial nominal yield. | Direct indexation of principal to CPI; raises liabilities during price spikes. |
+| **Indexation** | **Inflation-Linked (TIPS)** | Protects real purchasing power; reduces initial nominal yield. | Direct indexation of principal to CPI; raises liabilities during price spikes. |
 | **Investor Base** | **Domestic Banks** | Captive buyer base; strengthens sovereign-bank doom loop. | Exposes banking system to sovereign mark-to-market losses. |
-|  | **Foreign Investors** | Deepens capital pool; reduces domestic crowding out; lowers yields. | High volatility; risk of sudden stop or capital flight during crises. |
-|  | **Central Bank (SOMA)** | Suppresses yields; shortens consolidated maturity via reserve expansion. | Monetization risk; fuels inflation; limits monetary policy space. |
+| **Investor Base** | **Foreign Investors** | Deepens capital pool; reduces domestic crowding out; lowers yields. | High volatility; risk of sudden stop or capital flight during crises. |
+| **Investor Base** | **Central Bank (SOMA)** | Suppresses yields; shortens consolidated maturity via reserve expansion. | Monetization risk; fuels inflation; limits monetary policy space. |
 
 Treasuries manage these debt variables through structured auction calendars, issuing debt via a primary dealer system. Primary dealers are required to submit competitive bids in every treasury auction for at least their pro-rata share of the offered amount, ensuring complete coverage. This primary dealer system acts as a key intermediary, absorbing treasury supply and distributing it to the broader financial system.
 
@@ -1093,8 +1094,8 @@ Conversely, tax collection and Treasury debt issuance drain bank deposits and co
 - Congressional Budget Office. (2025). *The Budget and Economic Outlook: 2025 to 2035*. Congressional Budget Office.
 - Eichengreen, B., & Mody, A. (2004). "Do Collective Action Clauses Raise Borrowing Costs?" *Economic Journal*, 114(495), 247–264.
 - Farhi, E., & Tirole, J. (2018). "Deadly Embrace: Sovereign and Financial Balance Sheets Doom Loops." *Review of Economic Studies*, 85(3), 1781–1823.
-- International Monetary Fund. (2018). *Managing Sovereign Debt and the Sovereign-Bank Nexus*. IMF Departmental Paper.
-- International Monetary Fund. (2022). *Review of the Debt Sustainability Framework for Market Access Countries*. IMF Policy Paper.
+- Dell'Ariccia, G., Ferreira, C., Jenkinson, N., Laeven, L., Martin, A., Minoiu, C., & Popov, A. (2018). *Managing the Sovereign-Bank Nexus*. IMF Departmental Paper No. 18/16, International Monetary Fund.
+- International Monetary Fund. (2021). *Review of the Debt Sustainability Framework for Market Access Countries*. IMF Policy Paper No. 2021/003, International Monetary Fund.
 - Organisation for Economic Co-operation and Development. (2024). *Fiscal Sustainability of Health Systems: How to Finance More Resilient Health Systems When Money Is Tight?* OECD Publishing.
 - Reinhart, C. M., & Sbrancia, M. B. (2015). "The Liquidation of Government Debt." *Economic Policy*, 30(82), 291–333.
 - Rojas, L. E., & Thaler, D. (2024). "The Bright Side of the Doom Loop: Banks' Sovereign Exposure and Default Incentives." *European Economic Review*, 170, 104876.

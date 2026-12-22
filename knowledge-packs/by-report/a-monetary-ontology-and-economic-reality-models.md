@@ -582,7 +582,7 @@ With the monetary ontology and structural hierarchy established in Report A, the
 - Basel Committee on Banking Supervision (BCBS) (2013). *Basel III: The Liquidity Coverage Ratio and Liquidity Risk Monitoring Tools*. Bank for International Settlements.
 - Basel Committee on Banking Supervision (BCBS) (2014). *Basel III: The Net Stable Funding Ratio*. Bank for International Settlements.
 - Basel Committee on Banking Supervision (BCBS) (2014). *Basel III Leverage Ratio Framework and Disclosure Requirements*. Bank for International Settlements.
-- Board of Governors of the Federal Reserve System, FDIC, & OCC (2025). *Regulatory Capital Rule: Modifications to the Enhanced Supplementary Leverage Ratio Standards for U.S. Global Systemically Important Bank Holding Companies* (Final Rule, effective April 1, 2026).
+- Board of Governors of the Federal Reserve System, FDIC, & OCC (2025). *Regulatory Capital Rule: Modifications to the Enhanced Supplementary Leverage Ratio Standards for U.S. Global Systemically Important Bank Holding Companies* (Final Rule, effective April 1, 2026). *Federal Register*, Vol. 90, No. 228, December 1, 2025.
 - Afonso, G., Cisternas, G., & Riordan, W. (2024). "Who Is Borrowing and Lending in the Eurodollar and Selected Deposit Markets?" *Liberty Street Economics*, Federal Reserve Bank of New York, May 13, 2024.
 - Fleming, M. J., & Klagge, N. J. (2010). "The Federal Reserve's Foreign Exchange Swap Lines." *Current Issues in Economics and Finance*, 16(4), Federal Reserve Bank of New York.
 - International Monetary Fund (IMF) (2025). *Currency Composition of Official Foreign Exchange Reserves (COFER): Updates on the Implementation of Imputation Procedure of Unallocated Portion* (BOPCOM 25/22).

@@ -560,10 +560,10 @@ As capital scarcity coordinates a leaner, more disciplined technology ecosystem,
 
 ## Primary Anchor Bibliography
 
-- Carta. (2025). *State of Private Markets: Q4 2024 and Startup Shutdowns Report*. Carta Insights.
+- Carta. (2025). *State of Private Markets: Q4 2024*. Carta Insights.
 - Ewens, M., Nanda, R., & Rhodes-Kropf, M. (2018). "Cost of Experimentation and the Evolution of Venture Capital." *Journal of Financial Economics*, 128(3), 422–442.
 - Gompers, P. A., Gornall, W., Kaplan, S. N., & Strebulaev, I. A. (2020). "How Do Venture Capitalists Make Decisions?" *Journal of Financial Economics*, 135(1), 169–190.
 - Gornall, W., & Strebulaev, I. A. (2020). "Squaring Venture Capital Valuations with Reality." *Journal of Financial Economics*, 135(1), 120–143.
 - Kaplan, S. N., & Lerner, J. (2016). "Venture Capital Data: Opportunities and Challenges." *NBER Working Paper*, No. 22500.
 - PitchBook & National Venture Capital Association. (2026). *PitchBook-NVCA Venture Monitor*. PitchBook Data.
-- World Economic Forum. (2026). *The Future of Venture Capital and Innovation Finance*. World Economic Forum.
+- World Economic Forum. (2026). *The Future of Venture Capital: Unlocking Liquidity and Growth*. World Economic Forum.

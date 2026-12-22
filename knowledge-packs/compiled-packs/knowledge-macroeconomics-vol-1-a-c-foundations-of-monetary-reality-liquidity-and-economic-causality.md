@@ -592,7 +592,7 @@ With the monetary ontology and structural hierarchy established in Report A, the
 - Basel Committee on Banking Supervision (BCBS) (2013). *Basel III: The Liquidity Coverage Ratio and Liquidity Risk Monitoring Tools*. Bank for International Settlements.
 - Basel Committee on Banking Supervision (BCBS) (2014). *Basel III: The Net Stable Funding Ratio*. Bank for International Settlements.
 - Basel Committee on Banking Supervision (BCBS) (2014). *Basel III Leverage Ratio Framework and Disclosure Requirements*. Bank for International Settlements.
-- Board of Governors of the Federal Reserve System, FDIC, & OCC (2025). *Regulatory Capital Rule: Modifications to the Enhanced Supplementary Leverage Ratio Standards for U.S. Global Systemically Important Bank Holding Companies* (Final Rule, effective April 1, 2026).
+- Board of Governors of the Federal Reserve System, FDIC, & OCC (2025). *Regulatory Capital Rule: Modifications to the Enhanced Supplementary Leverage Ratio Standards for U.S. Global Systemically Important Bank Holding Companies* (Final Rule, effective April 1, 2026). *Federal Register*, Vol. 90, No. 228, December 1, 2025.
 - Afonso, G., Cisternas, G., & Riordan, W. (2024). "Who Is Borrowing and Lending in the Eurodollar and Selected Deposit Markets?" *Liberty Street Economics*, Federal Reserve Bank of New York, May 13, 2024.
 - Fleming, M. J., & Klagge, N. J. (2010). "The Federal Reserve's Foreign Exchange Swap Lines." *Current Issues in Economics and Finance*, 16(4), Federal Reserve Bank of New York.
 - International Monetary Fund (IMF) (2025). *Currency Composition of Official Foreign Exchange Reserves (COFER): Updates on the Implementation of Imputation Procedure of Unallocated Portion* (BOPCOM 25/22).
@@ -911,7 +911,7 @@ With static monetary ontology (`A-ONT`) and kinetic liquidity plumbing (`B-LIQ`)
 - Duffie, D. (2020). "Still the World's Safe Haven? Redesigning the U.S. Treasury Market After the COVID-19 Crisis." *Hutchins Center Working Paper* No. 62, Brookings Institution.
 - Kim, S.-J., & Shin, H. S. (2023). "Theory of Supply Chains: A Working Capital Approach." *BIS Working Paper* No. 1070.
 - Barth, D., Beltran, D. O., Hoops, M., Kahn, R. J., Liu, E., & Perozek, M. G. (2025). "The Cross-Border Trail of the Treasury Basis Trade." *FEDS Notes*, Board of Governors of the Federal Reserve System, October 15, 2025.
-- Securities and Exchange Commission (SEC) (2025). *Extension of Compliance Dates for Standards for Covered Clearing Agencies for U.S. Treasury Securities and Application of the Broker-Dealer Customer Protection Rule With Respect to U.S. Treasury Securities* (Release No. 34-102487, February 25, 2025).
+- Securities and Exchange Commission (SEC) (2025). *Extension of Compliance Dates for Standards for Covered Clearing Agencies for U.S. Treasury Securities and Application of the Broker-Dealer Customer Protection Rule With Respect to U.S. Treasury Securities* (Release No. 34-102487, February 25, 2025). U.S. Securities and Exchange Commission / *Federal Register*.
 - Federal Reserve Bank of New York (2025). *FAQs: Standing Repo Facility Operations* (updated December 10, 2025, removing aggregate operational limit).
 - Financial Stability Board (FSB) (2025). *Global Monitoring Report on Non-Bank Financial Intermediation 2025*. Financial Stability Board.
 - Financial Stability Board (FSB) (2026). *Global Monitoring Report on Nonbank Financial Intermediation 2026*. Financial Stability Board.

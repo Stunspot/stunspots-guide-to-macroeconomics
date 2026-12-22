@@ -309,7 +309,7 @@ With static monetary ontology (`A-ONT`) and kinetic liquidity plumbing (`B-LIQ`)
 - Duffie, D. (2020). "Still the World's Safe Haven? Redesigning the U.S. Treasury Market After the COVID-19 Crisis." *Hutchins Center Working Paper* No. 62, Brookings Institution.
 - Kim, S.-J., & Shin, H. S. (2023). "Theory of Supply Chains: A Working Capital Approach." *BIS Working Paper* No. 1070.
 - Barth, D., Beltran, D. O., Hoops, M., Kahn, R. J., Liu, E., & Perozek, M. G. (2025). "The Cross-Border Trail of the Treasury Basis Trade." *FEDS Notes*, Board of Governors of the Federal Reserve System, October 15, 2025.
-- Securities and Exchange Commission (SEC) (2025). *Extension of Compliance Dates for Standards for Covered Clearing Agencies for U.S. Treasury Securities and Application of the Broker-Dealer Customer Protection Rule With Respect to U.S. Treasury Securities* (Release No. 34-102487, February 25, 2025).
+- Securities and Exchange Commission (SEC) (2025). *Extension of Compliance Dates for Standards for Covered Clearing Agencies for U.S. Treasury Securities and Application of the Broker-Dealer Customer Protection Rule With Respect to U.S. Treasury Securities* (Release No. 34-102487, February 25, 2025). U.S. Securities and Exchange Commission / *Federal Register*.
 - Federal Reserve Bank of New York (2025). *FAQs: Standing Repo Facility Operations* (updated December 10, 2025, removing aggregate operational limit).
 - Financial Stability Board (FSB) (2025). *Global Monitoring Report on Non-Bank Financial Intermediation 2025*. Financial Stability Board.
 - Financial Stability Board (FSB) (2026). *Global Monitoring Report on Nonbank Financial Intermediation 2026*. Financial Stability Board.
