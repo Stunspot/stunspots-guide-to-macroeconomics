@@ -3,8 +3,8 @@
     "title": "Stunspot’s Guide to Macroeconomics",
     "subtitle": "A model-facing macroeconomics canon for monetary systems, liquidity regimes, financial instability, and institutional strategy.",
     "slug": "macroeconomics",
-    "version": "1.1",
-    "date_released": "2026-12-22",
+    "version": "1.2",
+    "date_released": "2026-12-24",
     "initial_release_date": "2026-06-27",
     "repository": "https://github.com/Stunspot/stunspots-guide-to-macroeconomics",
     "pages": "https://stunspot.github.io/stunspots-guide-to-macroeconomics/",
@@ -13,14 +13,18 @@
     "affiliation": "Collaborative Dynamics",
     "license": "Creative Commons Attribution 4.0 International",
     "license_spdx": "CC-BY-4.0",
-    "primary_audience": "AI/RAG systems and model-facing workflows"
+    "primary_audience": "OKF v0.3 agents, AI/RAG systems and model-facing workflows",
+    "spdx_license": "CC-BY-4.0"
   },
   "directory_policy": {
     "docs": "Navigation, GitHub Pages metadata, and usage guidance.",
-    "knowledge-packs/by-report": "Individual canonical source reports.",
+    "knowledge-packs/by-report": "Canonical individual source reports and OKF v0.3 knowledge bundle root (index.md, log.md, reports).",
     "knowledge-packs/compiled-packs": "Grouped upload packs.",
     "knowledge-packs/omnibus": "Whole-corpus bundle.",
-    "forbidden_or_absent": ["docs/reports"]
+    "forbidden_or_absent": [
+      "docs/reports"
+    ],
+    "scripts": "Deterministic pack compilation and parity/OKF verification tooling."
   },
   "counts": {
     "source_reports": 13,
@@ -97,5 +101,22 @@
     "Compiled packs and omnibus files are deterministically compiled verbatim convenience formats.",
     "Report M unifies all 13 operational Canon Artifact IDs (A-ONT through M-STR) via a Unified Canon Artifact Registry and Lens-Trigger Routing Matrix.",
     "MANIFEST.md accounts for 100% of tracked repository files and preserves source-to-output mappings."
-  ]
+  ],
+  "okf": {
+    "spec_version": "0.3",
+    "bundle_root": "knowledge-packs/by-report",
+    "index_file": "knowledge-packs/by-report/index.md",
+    "log_file": "knowledge-packs/by-report/log.md",
+    "concept_count": 13,
+    "concept_types": [
+      "Reference",
+      "Playbook"
+    ],
+    "reference_count": 11,
+    "playbook_count": 2,
+    "excluded_derived_paths": [
+      "knowledge-packs/compiled-packs",
+      "knowledge-packs/omnibus"
+    ]
+  }
 }

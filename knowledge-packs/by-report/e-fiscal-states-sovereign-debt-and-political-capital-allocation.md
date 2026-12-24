@@ -1,3 +1,39 @@
+---
+type: Reference
+title: "E. Fiscal States, Sovereign Debt, and Political Capital Allocation — Government Spending Systems, Debt Structures, and Fiscal Constraint Dynamics"
+description: "Connects fiscal capacity, sovereign debt structures, public balance sheets, distributional politics, and state-level constraint management."
+tags:
+  - macroeconomics
+  - monetary-systems
+  - fiscal
+  - states
+  - sovereign
+  - debt
+  - e-fis
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-d-cbi
+    resource: "/d-central-banking-systems-and-monetary-intervention-architecture.md"
+    title: "D. Central Banking Systems & Monetary Intervention Architecture — Institutional Monetary Control, Policy Instruments, and Liquidity Management Systems"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039281"
+    title: "Stunspot’s Guide to Macroeconomics (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report E (13 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot’s Guide to Macroeconomics"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "E"
+x-cd-artifact-id: "E-FIS"
+x-cd-volume: "Volume 2. D-F — Monetary Governance, Institutional Control, and Policy Transmission"
+---
 # E. Fiscal States, Sovereign Debt, and Political Capital Allocation — Government Spending Systems, Debt Structures, and Fiscal Constraint Dynamics
 
 ## Domain Orientation: The Political Architecture of Monetary Transmission
@@ -673,25 +709,25 @@ Conversely, an emerging market sovereign with low Currency Hierarchy (H) and wea
 
 ## Applied Handoff to Report F: Banking Systems, Credit Allocation, and Financial Intermediation
 
-The analysis of the fiscal state and sovereign debt dynamics establishes the primary assets and liabilities that govern the commercial banking system. **Report F: Banking Systems, Credit Allocation, and Financial Intermediation** must inherit and build upon these structural linkages:
+The analysis of the fiscal state and sovereign debt dynamics establishes the primary assets and liabilities that govern the commercial banking system. **[Report F](./f-banking-systems-credit-allocation-and-financial-intermediation.md): Banking Systems, Credit Allocation, and Financial Intermediation** must inherit and build upon these structural linkages:
 
 ### 1. Sovereign Bonds as HQLA and Collateral
 
-Report F must operationalize how government bonds serve as the foundational category of High-Quality Liquid Assets (HQLA) for satisfying Basel III Liquidity Coverage Ratios (LCR). These bonds act as the primary collateral in wholesale repo markets, which are intermediated by primary dealers and cleared through central clearing houses (e.g., FICC-GSD). Changes in Treasury issuance volume, maturity structure, or market liquidity alter the supply of this collateral, directly affecting bank funding, liquidity creation, and the transmission of short-term interest rates.
+[Report F](./f-banking-systems-credit-allocation-and-financial-intermediation.md) must operationalize how government bonds serve as the foundational category of High-Quality Liquid Assets (HQLA) for satisfying Basel III Liquidity Coverage Ratios (LCR). These bonds act as the primary collateral in wholesale repo markets, which are intermediated by primary dealers and cleared through central clearing houses (e.g., FICC-GSD). Changes in Treasury issuance volume, maturity structure, or market liquidity alter the supply of this collateral, directly affecting bank funding, liquidity creation, and the transmission of short-term interest rates.
 
 ### 2. The Benchmark Curve and Bank Asset Pricing
 
-Sovereign bond yields establish the risk-free benchmark curve against which banks price all private assets, mortgages, and corporate loans. Report F must analyze how changes in the sovereign term premium and auction bid-to-cover ratios transmit to the private sector, shifting the cost of credit and bank capital allocation.
+Sovereign bond yields establish the risk-free benchmark curve against which banks price all private assets, mortgages, and corporate loans. [Report F](./f-banking-systems-credit-allocation-and-financial-intermediation.md) must analyze how changes in the sovereign term premium and auction bid-to-cover ratios transmit to the private sector, shifting the cost of credit and bank capital allocation.
 
 ### 3. The Sovereign-Bank Doom Loop and Regulatory Risk Weights
 
-Under current Basel regulations, sovereign bonds enjoy a zero-risk weight privilege, meaning banks do not have to hold regulatory capital against their portfolios of domestic government debt. This regulatory carve-out incentivizes home bias, concentrating sovereign risk on bank balance sheets. Report F should examine how sovereign downgrades or restructuring default events spill over to the banking system, potentially triggering banking crises and forcing state-funded bank rescues.
+Under current Basel regulations, sovereign bonds enjoy a zero-risk weight privilege, meaning banks do not have to hold regulatory capital against their portfolios of domestic government debt. This regulatory carve-out incentivizes home bias, concentrating sovereign risk on bank balance sheets. [Report F](./f-banking-systems-credit-allocation-and-financial-intermediation.md) should examine how sovereign downgrades or restructuring default events spill over to the banking system, potentially triggering banking crises and forcing state-funded bank rescues.
 
 ### 4. Deposit Creation and Central Bank Reserves
 
 Fiscal deficits and government spending directly alter the banking system's balance sheet structure. When the treasury spends, it shifts funds from its account at the central bank (e.g., the Treasury General Account) to commercial bank reserves, creating new bank deposits in the process.
 
-Conversely, tax collection and Treasury debt issuance drain bank deposits and commercial bank reserves. Report F must inherit these monetary mechanics to analyze how fiscal-monetary coordination and debt management operations shape banking system liquidity and private credit expansion.
+Conversely, tax collection and Treasury debt issuance drain bank deposits and commercial bank reserves. [Report F](./f-banking-systems-credit-allocation-and-financial-intermediation.md) must inherit these monetary mechanics to analyze how fiscal-monetary coordination and debt management operations shape banking system liquidity and private credit expansion.
 
 ## Canon Operational Artifact: Sovereign Fiscal Constraint & Debt-Dynamics Profile (`E-FIS`)
 

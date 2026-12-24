@@ -1,10 +1,46 @@
+---
+type: Reference
+title: "J. Information Liquidity, Narrative Markets, and Attention Allocation Systems — How Financial Conditions Shape Visibility, Media Incentives, and Public-Reality Formation"
+description: "Treats information, narrative, media capacity, attention allocation, and public reality as macro-financial transmission layers."
+tags:
+  - macroeconomics
+  - monetary-systems
+  - information
+  - liquidity
+  - narrative
+  - markets
+  - j-nar
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-i-inv
+    resource: "/i-innovation-finance-venture-liquidity-and-speculative-capital-formation.md"
+    title: "I. Innovation Finance, Venture Liquidity, and Speculative Capital Formation — The Macro Conditions Governing Innovation Funding and Technological Expansion"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039281"
+    title: "Stunspot’s Guide to Macroeconomics (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report J (12 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot’s Guide to Macroeconomics"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "J"
+x-cd-artifact-id: "J-NAR"
+x-cd-volume: "Volume 4. J-M — Information Systems, Strategic Signaling, and Narrative Liquidity"
+---
 # J. Information Liquidity, Narrative Markets, and Attention Allocation Systems — How Financial Conditions Shape Visibility, Media Incentives, and Public-Reality Formation
 
 ## Domain Orientation: Information, Expectation, and Macroeconomic Reality
 
 Within the macro-financial framework established in previous reports, the physical movement of capital and the pricing of risk assets are governed by a foundational layer of coordinated expectations. While preceding analyses have mapped the mechanics of monetary ontology, liquidity physics, sovereign debt dynamics, and credit intermediation, this report examines the fundamental substrate through which these systems operate: the information environment. Information does not merely serve as a neutral, reflective mirror of macroeconomic fundamentals. Instead, in reflexive, complex financial systems, the production, distribution, and consumption of information act as primary transmission channels that determine how capital is allocated, how institutional legitimacy is preserved or eroded, and how systemic crises are triggered and propagated.
 
-To understand the systemic transmission of economic reality, it is necessary to carry forward the structural distinctions among money, credit, collateral, and liquidity. Just as a financial asset requires market liquidity—the ease of converting an asset into cash without causing a significant price impact—so too does a fact, investigation, or structural warning require information liquidity to become an actionable economic belief. Where Report I demonstrated the specialized mechanics of venture finance in translating technological expectations into material capital formation, this report generalizes that mechanism across the entire macroeconomy.
+To understand the systemic transmission of economic reality, it is necessary to carry forward the structural distinctions among money, credit, collateral, and liquidity. Just as a financial asset requires market liquidity—the ease of converting an asset into cash without causing a significant price impact—so too does a fact, investigation, or structural warning require information liquidity to become an actionable economic belief. Where [Report I](./i-innovation-finance-venture-liquidity-and-speculative-capital-formation.md) demonstrated the specialized mechanics of venture finance in translating technological expectations into material capital formation, this report generalizes that mechanism across the entire macroeconomy.
 
 Narratives are not merely decorative commentary sitting on top of the real economy; they are highly structured coordination instruments. In a state of radical, Knightian uncertainty, where future outcomes cannot be mapped using standard probability distributions, economic actors rely on narrative frameworks to make decisions. These narratives actively shape expectations, guide capital flows, alter discount rates, coordinate behavior, and define what society can publicly perceive.
 
@@ -299,13 +335,13 @@ The following matrix operationalizes how subjective expectations and information
 
 ## System Integration and Downstream Handoffs
 
-To formalize the integration of the information environment into the broader Macro-Financial Systems canon, we establish the Information-to-Crisis Diagnostic Bridge and the Information and Narrative Ontology Registry. These tools translate qualitative communications into structured, quantifiable vectors that connect information liquidity directly to crisis propagation (Report K) and regime diagnostics (Report L).
+To formalize the integration of the information environment into the broader Macro-Financial Systems canon, we establish the Information-to-Crisis Diagnostic Bridge and the Information and Narrative Ontology Registry. These tools translate qualitative communications into structured, quantifiable vectors that connect information liquidity directly to crisis propagation ([Report K](./k-financial-instability-crisis-cascades-and-systemic-collapse-mechanics.md)) and regime diagnostics ([Report L](./l-macro-diagnostics-regime-detection-and-economic-intelligence-systems.md)).
 
 ## Information-to-Crisis Diagnostic Bridge
 
 The following map systemizes the conceptual variables, operational proxies, and systemic metrics that transfer from this report directly into downstream crisis modeling and economic intelligence workflows.
 
-| Ontological Concept | Key Media-Financial Variable | Primary Analytical Proxy | Crisis Cascades Impact (Report K Link) |
+| Ontological Concept | Key Media-Financial Variable | Primary Analytical Proxy | Crisis Cascades Impact ([Report K](./k-financial-instability-crisis-cascades-and-systemic-collapse-mechanics.md) Link) |
 | :---- | :---- | :---- | :---- |
 | **Source Ecology** | Ratio of investigative reporting to access-dependent aggregation. | Newsroom payroll budgets and foreign bureau network sizes. | Determines whether systemic corporate frauds or balance-sheet decays are exposed before collapse. |
 | **Attention Allocation** | Daily changes in Aggregate Retail Attention (ARA) vs. Institutional Attention (AIA). | Search query volumes, financial media coverage, and terminal analytics. | Predicts whether asset-price moves represent stable risk pricing or transitory retail overvaluation. |
@@ -359,9 +395,9 @@ This registry provides formal definitions and operational metrics for thirty-thr
 
 This report has demonstrated that information is not an exogenous, neutral input into the macro-financial system. Instead, it is a procyclically financed, structurally constrained, and reflexively powerful coordination layer that actively manufactures public reality. The metrics, matrices, and maps established here provide a systematic diagnostic toolkit for evaluating the structural stability of the global financial architecture under stress.
 
-This analysis serves as the direct operational bridge to **Report K: Financial Instability, Crisis Cascades, and Systemic Collapse Mechanics**. While traditional crisis modeling focuses on capital ratios and balance-sheet mismatches, Report K will demonstrate that systemic collapses are fundamentally triggered and accelerated by failures of coordinated belief.
+This analysis serves as the direct operational bridge to **[Report K](./k-financial-instability-crisis-cascades-and-systemic-collapse-mechanics.md): Financial Instability, Crisis Cascades, and Systemic Collapse Mechanics**. While traditional crisis modeling focuses on capital ratios and balance-sheet mismatches, [Report K](./k-financial-instability-crisis-cascades-and-systemic-collapse-mechanics.md) will demonstrate that systemic collapses are fundamentally triggered and accelerated by failures of coordinated belief.
 
-To execute this analysis, Report K will directly inherit the following critical variables and mechanics:
+To execute this analysis, [Report K](./k-financial-instability-crisis-cascades-and-systemic-collapse-mechanics.md) will directly inherit the following critical variables and mechanics:
 
 * **Rumor Velocity (V_rumor):** The metric of high-speed digital transmission that eliminates the traditional operational runway available to regulators and bank managers during a distress event.
 * **Confidence Collapse Threshold:** The point at which official reassurances lose public legitimacy and are instead interpreted by market participants as active confirmations of insolvency.
@@ -370,7 +406,7 @@ To execute this analysis, Report K will directly inherit the following critical 
 * **Blame and Legitimacy Allocation:** The process through which crisis narrative framing determines what policy interventions (e.g., bailouts, deposit guarantees, or structural nationalizations) are deemed legitimate by the political class and the public.
 * **Short-Seller Coordination Mechanics:** The structural behavior of activist short-interest networks utilizing digital channels to construct forensic and highly viral narratives of corporate distress, coordinating institutional capitulation before fundamentals adjust.
 
-By integrating these variables, Report K will begin where this report ends: demonstrating that in a reflexive, complex financial system, the ultimate failure of solvency is always preceded by the absolute collapse of information liquidity.
+By integrating these variables, [Report K](./k-financial-instability-crisis-cascades-and-systemic-collapse-mechanics.md) will begin where this report ends: demonstrating that in a reflexive, complex financial system, the ultimate failure of solvency is always preceded by the absolute collapse of information liquidity.
 
 ## Canon Operational Artifact: Information & Narrative Liquidity Diagnostic (`J-NAR`)
 

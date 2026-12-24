@@ -1,6 +1,6 @@
 # Security Policy
 
-This repository contains Markdown knowledge materials for **Stunspot’s Guide to Macroeconomics**, not executable software.
+This repository contains Markdown knowledge materials for **Stunspot’s Guide to Macroeconomics** (plus a small maintainer build/verification script, `scripts/build_and_verify.py`), not hosted runtime software.
 
 ## Report Sensitive Issues
 

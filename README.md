@@ -6,7 +6,8 @@
 
 **A model-facing macroeconomics canon for monetary systems, liquidity regimes, financial instability, and institutional strategy.**
 
-![Status](https://img.shields.io/badge/status-v1.1-darkgreen)
+![Status](https://img.shields.io/badge/status-v1.2-darkgreen)
+![OKF](https://img.shields.io/badge/OKF-v0.3_conformant-teal)
 ![Source reports](https://img.shields.io/badge/source_reports-13-blue)
 ![Canon artifacts](https://img.shields.io/badge/canon_artifacts-13-teal)
 ![Compiled packs](https://img.shields.io/badge/compiled_packs-4-blueviolet)
@@ -52,7 +53,7 @@ Browse the full library: [Gateway Repo](https://github.com/Stunspot/stunspots-gu
 Pick whichever route fits your setup:
 
 - **No Git required (recommended for most users):** Download the release ZIP from [Latest Release](https://github.com/Stunspot/stunspots-guide-to-macroeconomics/releases/latest) and extract `knowledge-packs/`.
-- **Download individual Markdown files:** Open [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) (4 volume bundles, `170–297 KB` each; `832 KB` total) or [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) (13 individual reports, `48–85 KB` each) and download only the `.md` files you need.
+- **Download individual Markdown files:** Open [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) (4 volume bundles, `171–300 KB` each; `839 KB` total) or [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) (13 individual reports, `50–87 KB` each) and download only the `.md` files you need.
 - **Clone with Git:**
 
 ```bash
@@ -61,7 +62,7 @@ git clone https://github.com/Stunspot/stunspots-guide-to-macroeconomics.git
 
 ### 2. Upload the smallest useful pack
 
-All 4 compiled packs total **`832 KB`** (`170–297 KB` per file), fitting cleanly inside most AI project workspaces. If you want tight single-topic focus or operate inside a very small context window, upload just the 1–3 relevant source reports (`48–85 KB` each) from `knowledge-packs/by-report/`.
+All 4 compiled packs total **`839 KB`** (`171–300 KB` per file), fitting cleanly inside most AI project workspaces. If you want tight single-topic focus or operate inside a very small context window, upload just the 1–3 relevant source reports (`50–87 KB` each) from `knowledge-packs/by-report/`.
 
 ### 3. Paste a Starter Instruction
 
@@ -80,7 +81,7 @@ Ask your configured workspace:
 
 ### 5. Quick Recovery
 
-- **Upload rejected or truncated:** Step down **Omnibus (`832 KB`) → Compiled Packs (`170–297 KB`; Vol. 4 is largest at `297 KB`) → Individual Reports (`48–85 KB`)**.
+- **Upload rejected or truncated:** Step down **Omnibus (`839 KB`) → Compiled Packs (`171–300 KB`; Vol. 4 is largest at `300 KB`) → Individual Reports (`50–87 KB`)**.
 - **Model ignores the canon or gives flat headline commentary:** Narrow loaded files to the 1–3 relevant reports, explicitly name the Report letter and Canon ID (for example, `Report E / E-FIS` or `Report K / K-CRI`), and restate the Starter Instruction.
 - **Output turns into bloated checklist theater:** Tell the model to enforce Report M’s Anti-Bureaucracy Rule—keep Tier 1 (`A-ONT`, `B-LIQ`, `C-REG`) silent backstage and activate only the 1–3 Tier 2/Tier 3 lenses earned by the decision.
 
@@ -149,9 +150,9 @@ For AI Projects, RAG systems, NotebookLM-style tools, long-context workspaces, a
 
 | Pack | Location | Files | Verified Size | Best Use |
 |---|---|---:|---|---|
-| **By Report** | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | 13 | `827 KB` total (`48–85 KB` each) | Canonical source authority. Highest traceability for report-level citations, selective upload, or surgical editing. |
-| **Compiled Packs** | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | 4 | `832 KB` total (Vol. 1: `173 KB`, Vol. 2: `192 KB`, Vol. 3: `170 KB`, Vol. 4: `297 KB`) | Recommended default. Preserves sequence while reducing file count and grouping reports by conceptual arc. |
-| **Omnibus** | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | 1 | `832 KB` | Best for archival, local search, or strong long-context systems that handle single-file corpora well. |
+| **By Report** | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | 13 | `853 KB` total (`50–87 KB` each) | Canonical source authority. Highest traceability for report-level citations, selective upload, or surgical editing. |
+| **Compiled Packs** | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | 4 | `839 KB` total (Vol. 1: `174 KB`, Vol. 2: `193 KB`, Vol. 3: `171 KB`, Vol. 4: `300 KB`) | Recommended default. Preserves sequence while reducing file count and grouping reports by conceptual arc. |
+| **Omnibus** | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | 1 | `839 KB` | Best for archival, local search, or strong long-context systems that handle single-file corpora well. |
 
 Most users should start with the **compiled packs**. See [Knowledge Packs](./docs/knowledge-packs.md) for per-report sizes and selection guidance.
 
@@ -161,8 +162,8 @@ Most users should start with the **compiled packs**. See [Knowledge Packs](./doc
 
 This canon was constructed through AI-assisted Deep Research synthesis using GPT and Gemini Deep Research, followed by a **v1.1** reconciliation, notation-standardization, citation-cleaning, and deterministic pack-compilation pass. That method enables broad macro-financial synthesis; it does not make every claim timeless, empirically exhaustive, or applicable to every economy or market structure.
 
-- **What `v1.1` guarantees:** All 13 planned source reports (`A`–`M`), 13 unified Canon Artifact IDs (`A-ONT`–`M-STR`), 4 deterministically compiled volume packs, 1 complete omnibus, manifests, and public navigation files are present, structurally aligned, and verified for verbatim pack parity and LF line-ending hygiene.
-- **What `v1.1` does not claim:** It is not a claim of independently verified empirical accuracy for every model or historical figure, predictive market performance, benchmarked model lift, or suitability for any specific portfolio, balance sheet, or trading decision.
+- **What `v1.2` guarantees:** All 13 planned source reports (`A`–`M`), 13 unified Canon Artifact IDs (`A-ONT`–`M-STR`), 4 deterministically compiled volume packs, 1 complete omnibus, manifests, and public navigation files are present, structurally aligned, and verified for verbatim pack parity and LF line-ending hygiene.
+- **What `v1.2` does not claim:** It is not a claim of independently verified empirical accuracy for every model or historical figure, predictive market performance, benchmarked model lift, or suitability for any specific portfolio, balance sheet, or trading decision.
 - **Reality wins:** Macroeconomic regimes, central-bank facilities, balance-sheet rules, and market structures evolve continuously. When current official data releases, central-bank operations, market pricing, or primary sources contradict the canon, current reality wins and the canon should be corrected.
 - **Non-advice boundary:** *Stunspot’s Guide to Macroeconomics* is **not investment, trading, tax, legal, or financial advice**, and it is **not a live market-data feed**. Verify current macroeconomic data, policy releases, accounting and regulatory rules, and consult qualified financial, treasury, tax, or legal advisors before acting on capital or market-sensitive decisions.
 
@@ -172,9 +173,13 @@ If you find an error, formula mismatch, or source-quality gap, please [open a co
 
 ## Citation, License, and Support
 
-- **Release:** Version **1.1** (2026-12-22; initial v1.0 release: 2026-06-27) · [Latest Release](https://github.com/Stunspot/stunspots-guide-to-macroeconomics/releases/latest) · [Release Status](./STATUS.md) · [Manifest](./MANIFEST.md)
+- **Release:** Version **1.2** (2026-12-24, OKF v0.3; v1.1 reconciliation: 2026-12-22; initial v1.0 release: 2026-06-27) · [Latest Release](https://github.com/Stunspot/stunspots-guide-to-macroeconomics/releases/latest) · [Release Status](./STATUS.md) · [Manifest](./MANIFEST.md)
 - **Inventory:** **13** source reports (`A`–`M`), **13** operational Canon Artifact IDs (`A-ONT`–`M-STR`), **4** compiled packs, **1** omnibus
 - **Author:** **Sam “stunspot” Walker / Collaborative Dynamics**
 - **DOI and Archive:** [10.5281/zenodo.21039281](https://doi.org/10.5281/zenodo.21039281) · [Citation metadata (`CITATION.cff`)](./CITATION.cff)
 - **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE.md). Provided as-is for educational, research, design, AI/RAG, and reference use.
 - **Project Links and Governance:** [GitHub repository](https://github.com/Stunspot/stunspots-guide-to-macroeconomics) · [GitHub Pages site](https://stunspot.github.io/stunspots-guide-to-macroeconomics/) · [Support](./SUPPORT.md) · [Security](./SECURITY.md) · [Contributing](./CONTRIBUTING.md)
+
+## OKF v0.3 Agent Bundle
+
+`knowledge-packs/by-report/` is a self-contained **Open Knowledge Format (OKF) v0.3** knowledge bundle (`index.md`, `log.md`, and canonical source reports tagged `Reference` and `Playbook`). Compiled packs and the omnibus remain outside the bundle root and are deterministically generated via `scripts/build_and_verify.py`.

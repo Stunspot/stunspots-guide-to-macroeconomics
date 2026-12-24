@@ -1,3 +1,39 @@
+---
+type: Reference
+title: "I. Innovation Finance, Venture Liquidity, and Speculative Capital Formation — The Macro Conditions Governing Innovation Funding and Technological Expansion"
+description: "Explains how liquidity regimes shape venture funding, speculative capital formation, startup survival, and technology-expansion cycles."
+tags:
+  - macroeconomics
+  - monetary-systems
+  - innovation
+  - finance
+  - venture
+  - liquidity
+  - i-inv
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-h-geo
+    resource: "/h-global-trade-systems-currency-hierarchies-and-geoeconomic-power.md"
+    title: "H. Global Trade Systems, Currency Hierarchies, and Geoeconomic Power"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039281"
+    title: "Stunspot’s Guide to Macroeconomics (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report I (7 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot’s Guide to Macroeconomics"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "I"
+x-cd-artifact-id: "I-INV"
+x-cd-volume: "Volume 3. G-I — Market Structure, Asset Regimes, and Capital Coordination"
+---
 # I. Innovation Finance, Venture Liquidity, and Speculative Capital Formation — The Macro Conditions Governing Innovation Funding and Technological Expansion
 
 ## 1. The Monetary Ontology of Possibility: Distinguishing Invention, Innovation, and Speculative Capital Formation
@@ -545,7 +581,7 @@ The rapid, annual development cycle of advanced computing architectures compress
 
 The coordination of innovation finance has entered a structural transition. The era of zero-rate speculation and unlimited venture subsidies has ended, replaced by a disciplined, capital-scarce environment where asset managers, private credit providers, and sovereign states dictate the boundaries of technological expansion. Survival in this regime requires a deep understanding of duration matching, unit economics, and contractual preference structures.
 
-As capital scarcity coordinates a leaner, more disciplined technology ecosystem, the focus of speculative attention is shifting. Capital pricing and technological feasibility are no longer determined in isolation; they are deeply coupled with the narrative structures that organize market expectations. To analyze how these narratives are synthesized, distributed, and monetized across global financial systems, this series now transitions to the final volume of the Macro-Financial Systems knowledge base, beginning with **Report J: Information Liquidity, Narrative Markets, and Attention Allocation Systems**.
+As capital scarcity coordinates a leaner, more disciplined technology ecosystem, the focus of speculative attention is shifting. Capital pricing and technological feasibility are no longer determined in isolation; they are deeply coupled with the narrative structures that organize market expectations. To analyze how these narratives are synthesized, distributed, and monetized across global financial systems, this series now transitions to the final volume of the Macro-Financial Systems knowledge base, beginning with **[Report J](./j-information-liquidity-narrative-markets-and-attention-allocation-systems.md): Information Liquidity, Narrative Markets, and Attention Allocation Systems**.
 
 ## Canon Operational Artifact: Innovation Finance & Venture Liquidity Regime Card (`I-INV`)
 

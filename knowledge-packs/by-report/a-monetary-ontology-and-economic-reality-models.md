@@ -1,3 +1,36 @@
+---
+type: Reference
+title: "A. Monetary Ontology & Economic Reality Models — The Nature of Money, Credit, Collateral, and Financial Abstraction"
+description: "Defines the monetary system as a hierarchy of settlement assets, credit promises, collateral relationships, and balance-sheet abstractions."
+tags:
+  - macroeconomics
+  - monetary-systems
+  - monetary
+  - ontology
+  - economic
+  - reality
+  - a-ont
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039281"
+    title: "Stunspot’s Guide to Macroeconomics (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report A (14 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot’s Guide to Macroeconomics"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "A"
+x-cd-artifact-id: "A-ONT"
+x-cd-volume: "Volume 1. A-C — Foundations of Monetary Reality, Liquidity, and Economic Causality"
+---
 # A. Monetary Ontology & Economic Reality Models — The Nature of Money, Credit, Collateral, and Financial Abstraction
 
 ## Introduction: The Central Tension and the Illusion of Simplicity
@@ -565,7 +598,7 @@ Report A supplies the always-on Tier 1 framing hook `A-ONT` used across the cano
 
 With the monetary ontology and structural hierarchy established in Report A, the foundation is laid to transition from the static balance-sheet profiles of these layered claims to their kinetic behavior.
 
-**Report B: Liquidity Physics and Global Capital Flow Dynamics** transitions from the ontology of money to its real-time operational dynamics, focusing on:
+**[Report B](./b-liquidity-physics-and-global-capital-flow-dynamics.md): Liquidity Physics and Global Capital Flow Dynamics** transitions from the ontology of money to its real-time operational dynamics, focusing on:
 
 * **Reserve Velocity & Payment Mechanics**: How the daily settlement constraint forces commercial banks to manage real-time liquidity through RTGS networks, daylight overdrafts, and intraday clearing mechanisms.
 * **The Microstructure of Secured Funding**: The mechanics of the repo market, exploring how bilateral and tri-party structures, collateral transformation, and dealer balance-sheet space shape daily pricing and liquidity distribution.

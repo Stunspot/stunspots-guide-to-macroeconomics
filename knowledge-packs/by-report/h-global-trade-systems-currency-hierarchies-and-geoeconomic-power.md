@@ -1,3 +1,39 @@
+---
+type: Reference
+title: "H. Global Trade Systems, Currency Hierarchies, and Geoeconomic Power"
+description: "Frames trade systems, reserve-currency structure, external constraints, and geoeconomic leverage within the global monetary hierarchy."
+tags:
+  - macroeconomics
+  - monetary-systems
+  - global
+  - trade
+  - currency
+  - hierarchies
+  - h-geo
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-g-apr
+    resource: "/g-asset-pricing-regimes-and-cross-market-liquidity-transmission.md"
+    title: "G. Asset Pricing Regimes & Cross-Market Liquidity Transmission — How Liquidity Conditions Shape Equities, Bonds, Real Estate, Commodities, and Venture Markets"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039281"
+    title: "Stunspot’s Guide to Macroeconomics (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report H (15 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot’s Guide to Macroeconomics"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "H"
+x-cd-artifact-id: "H-GEO"
+x-cd-volume: "Volume 3. G-I — Market Structure, Asset Regimes, and Capital Coordination"
+---
 # H. Global Trade Systems, Currency Hierarchies, and Geoeconomic Power
 
 The governing proposition of the modern international monetary order is absolute: the global economy is not flat. It is a deeply stratified hierarchy of currencies, claims, chokepoints, and permissions. While standard macroeconomic models frequently treat international trade as a frictionless exchange of goods and services between politically neutral actors guided by comparative advantage, economic reality dictates that trade is fundamentally a balance-sheet and logistics system. Goods move across borders only because an underlying architecture of financial plumbing—invoices, credit lines, foreign exchange (FX) swaps, insurance contracts, and settlement rails—permits them to do so.
@@ -291,11 +327,11 @@ To ensure systemic continuity for subsequent reports within the Macro-Financial 
 
 ## Handoff to Report I: Innovation Finance and Venture Liquidity
 
-This analysis of global trade systems, currency hierarchies, and coercive statecraft provides the immediate macro-structural foundation for **Report I: Innovation Finance, Venture Liquidity, and Speculative Capital Formation**.
+This analysis of global trade systems, currency hierarchies, and coercive statecraft provides the immediate macro-structural foundation for **[Report I](./i-innovation-finance-venture-liquidity-and-speculative-capital-formation.md): Innovation Finance, Venture Liquidity, and Speculative Capital Formation**.
 
-Innovation is not funded in a vacuum. The venture capital pools that finance frontier technologies are directly constrained by the geoeconomic architecture outlined in this report. Report I must inherit the realities of supply-chain geopolitics—specifically, how export controls on critical minerals (such as gallium and germanium) and restrictions on advanced semiconductors dictate where AI infrastructure can be physically built, scaled, and operated.
+Innovation is not funded in a vacuum. The venture capital pools that finance frontier technologies are directly constrained by the geoeconomic architecture outlined in this report. [Report I](./i-innovation-finance-venture-liquidity-and-speculative-capital-formation.md) must inherit the realities of supply-chain geopolitics—specifically, how export controls on critical minerals (such as gallium and germanium) and restrictions on advanced semiconductors dictate where AI infrastructure can be physically built, scaled, and operated.
 
-Furthermore, Report I must integrate an understanding of capital controls, currency pegs, and FX mismatches to explain the friction of global Limited Partner (LP) flows and the viability of public-market exit venues. The ability to form speculative capital is deeply tethered to the reserve-currency hierarchy; a venture ecosystem cannot scale globally if it is cut off from dollar liquidity or ensnared by secondary sanctions. Ultimately, Report I will demonstrate that venture liquidity and technological sovereignty are entirely dependent upon the geoeconomic permission structures, capital coordination mechanisms, and strategic commodity access defined herein.
+Furthermore, [Report I](./i-innovation-finance-venture-liquidity-and-speculative-capital-formation.md) must integrate an understanding of capital controls, currency pegs, and FX mismatches to explain the friction of global Limited Partner (LP) flows and the viability of public-market exit venues. The ability to form speculative capital is deeply tethered to the reserve-currency hierarchy; a venture ecosystem cannot scale globally if it is cut off from dollar liquidity or ensnared by secondary sanctions. Ultimately, [Report I](./i-innovation-finance-venture-liquidity-and-speculative-capital-formation.md) will demonstrate that venture liquidity and technological sovereignty are entirely dependent upon the geoeconomic permission structures, capital coordination mechanisms, and strategic commodity access defined herein.
 
 ## Canon Operational Artifact: Currency Hierarchy & Geoeconomic Vulnerability Profile (`H-GEO`)
 

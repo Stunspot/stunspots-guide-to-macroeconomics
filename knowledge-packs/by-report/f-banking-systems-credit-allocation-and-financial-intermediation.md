@@ -1,3 +1,39 @@
+---
+type: Reference
+title: "F. Banking Systems, Credit Allocation, and Financial Intermediation — The Operational Architecture of Credit Creation and Capital Distribution"
+description: "Details bank balance sheets, credit creation, funding structure, intermediation, shadow banking, and constraint propagation."
+tags:
+  - macroeconomics
+  - monetary-systems
+  - banking
+  - credit
+  - allocation
+  - financial
+  - f-crd
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-e-fis
+    resource: "/e-fiscal-states-sovereign-debt-and-political-capital-allocation.md"
+    title: "E. Fiscal States, Sovereign Debt, and Political Capital Allocation — Government Spending Systems, Debt Structures, and Fiscal Constraint Dynamics"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039281"
+    title: "Stunspot’s Guide to Macroeconomics (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report F (13 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot’s Guide to Macroeconomics"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "F"
+x-cd-artifact-id: "F-CRD"
+x-cd-volume: "Volume 2. D-F — Monetary Governance, Institutional Control, and Policy Transmission"
+---
 # F. Banking Systems, Credit Allocation, and Financial Intermediation — The Operational Architecture of Credit Creation and Capital Distribution
 
 Commercial banks and non-bank financial intermediaries do not merely distribute pre-existing capital; they act as the primary operational conduits through which purchasing power is generated, priced, and selectively distributed across the macroeconomy. While aggregate monetary policy operates on system-wide liquidity parameters, the transmission of that policy is highly selective, regulated by institutional filters, balance-sheet constraints, and risk-pricing terms.
@@ -526,15 +562,15 @@ This model relies on loose monetary policy and public IPO exit windows. When mon
 
 ## Applied Handoff to Report G: Asset Pricing Regimes & Cross-Market Liquidity Transmission
 
-This report's exploration of credit creation and capital distribution provides the structural foundation for **Report G: Asset Pricing Regimes & Cross-Market Liquidity Transmission**. To maintain analytical continuity across the Macro-Financial Systems canon, Report G must inherit and expand upon several core concepts:
+This report's exploration of credit creation and capital distribution provides the structural foundation for **[Report G](./g-asset-pricing-regimes-and-cross-market-liquidity-transmission.md): Asset Pricing Regimes & Cross-Market Liquidity Transmission**. To maintain analytical continuity across the Macro-Financial Systems canon, [Report G](./g-asset-pricing-regimes-and-cross-market-liquidity-transmission.md) must inherit and expand upon several core concepts:
 
-1. **Leverage as Asset-Demand Fuel**: Report G should treat asset prices not merely as discounted cash flows, but as credit-allocation regimes. Systemic leverage, generated via repo rehypothecation and bank-provided prime brokerage lines, directly fuels asset-demand curves.
-2. **The Bank-Nonbank Nexus as a Liquidity Conduit**: Report G must incorporate the structural risk asymmetry defined in Report F: when asset markets correct, credit risk remains with the NBFIs, but liquidity risk is transferred back to the banking perimeter as funds draw down committed credit lines.
-3. **Refinancing Walls as Valuation Triggers**: The corporate and CRE refinancing walls (exceeding 1.5 trillion USD in maturing CRE debt across 2026–2027) must be treated in Report G as the primary triggers that convert book-value appraisal lags into realized market prices.
-4. **Private Credit Opacity as Valuation Lag**: The quarterly model-based marks used in private credit hide emerging credit distress. Report G should utilize this pricing lag to analyze the valuation divergence between public and private asset classes during macroeconomic transitions.
+1. **Leverage as Asset-Demand Fuel**: [Report G](./g-asset-pricing-regimes-and-cross-market-liquidity-transmission.md) should treat asset prices not merely as discounted cash flows, but as credit-allocation regimes. Systemic leverage, generated via repo rehypothecation and bank-provided prime brokerage lines, directly fuels asset-demand curves.
+2. **The Bank-Nonbank Nexus as a Liquidity Conduit**: [Report G](./g-asset-pricing-regimes-and-cross-market-liquidity-transmission.md) must incorporate the structural risk asymmetry defined in Report F: when asset markets correct, credit risk remains with the NBFIs, but liquidity risk is transferred back to the banking perimeter as funds draw down committed credit lines.
+3. **Refinancing Walls as Valuation Triggers**: The corporate and CRE refinancing walls (exceeding 1.5 trillion USD in maturing CRE debt across 2026–2027) must be treated in [Report G](./g-asset-pricing-regimes-and-cross-market-liquidity-transmission.md) as the primary triggers that convert book-value appraisal lags into realized market prices.
+4. **Private Credit Opacity as Valuation Lag**: The quarterly model-based marks used in private credit hide emerging credit distress. [Report G](./g-asset-pricing-regimes-and-cross-market-liquidity-transmission.md) should utilize this pricing lag to analyze the valuation divergence between public and private asset classes during macroeconomic transitions.
 5. **Sovereign Bonds as the Collateral Anchor**: Because sovereign government debt functions as the foundational risk-free collateral for repo markets and bank HQLA portfolios, fluctuations in sovereign yields directly alter the borrowing capacity and discount rates applied to all downstream financial assets.
 
-Through these inherited channels, Report G will demonstrate how changes in the credit-allocation machinery are transmitted across global financial markets, shaping asset-pricing regimes and cross-market liquidity.
+Through these inherited channels, [Report G](./g-asset-pricing-regimes-and-cross-market-liquidity-transmission.md) will demonstrate how changes in the credit-allocation machinery are transmitted across global financial markets, shaping asset-pricing regimes and cross-market liquidity.
 
 ## Canon Operational Artifact: Banking & Credit Allocation Constraint Profile (`F-CRD`)
 

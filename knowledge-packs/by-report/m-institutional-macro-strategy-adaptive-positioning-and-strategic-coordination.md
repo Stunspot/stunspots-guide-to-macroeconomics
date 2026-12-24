@@ -1,3 +1,72 @@
+---
+type: Playbook
+title: "M. Institutional Macro Strategy, Adaptive Positioning, and Strategic Coordination — Applying Macro Intelligence to Capital Allocation, Organizational Survival, and Strategic Action"
+description: "Applies macro intelligence to institutional exposure, liquidity planning, capital allocation, governance, crisis coordination, and unifies all 13 Canon Artifacts."
+tags:
+  - macroeconomics
+  - monetary-systems
+  - institutional
+  - macro
+  - strategy
+  - adaptive
+  - m-str
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-monetary-ontology-and-economic-reality-models.md"
+    title: "A. Monetary Ontology & Economic Reality Models — The Nature of Money, Credit, Collateral, and Financial Abstraction"
+  - id: canon-b-liq
+    resource: "/b-liquidity-physics-and-global-capital-flow-dynamics.md"
+    title: "B. Liquidity Physics and Global Capital Flow Dynamics — The Mechanics of Liquidity Creation, Destruction, and Transmission Across Financial Systems"
+  - id: canon-c-reg
+    resource: "/c-macro-causal-architecture-and-economic-regime-theory.md"
+    title: "C. Macro-Causal Architecture & Economic Regime Theory — A Systems-Level Framework for Economic Cycles, Regime Shifts, and Structural Transitions"
+  - id: canon-d-cbi
+    resource: "/d-central-banking-systems-and-monetary-intervention-architecture.md"
+    title: "D. Central Banking Systems & Monetary Intervention Architecture — Institutional Monetary Control, Policy Instruments, and Liquidity Management Systems"
+  - id: canon-e-fis
+    resource: "/e-fiscal-states-sovereign-debt-and-political-capital-allocation.md"
+    title: "E. Fiscal States, Sovereign Debt, and Political Capital Allocation — Government Spending Systems, Debt Structures, and Fiscal Constraint Dynamics"
+  - id: canon-f-crd
+    resource: "/f-banking-systems-credit-allocation-and-financial-intermediation.md"
+    title: "F. Banking Systems, Credit Allocation, and Financial Intermediation — The Operational Architecture of Credit Creation and Capital Distribution"
+  - id: canon-g-apr
+    resource: "/g-asset-pricing-regimes-and-cross-market-liquidity-transmission.md"
+    title: "G. Asset Pricing Regimes & Cross-Market Liquidity Transmission — How Liquidity Conditions Shape Equities, Bonds, Real Estate, Commodities, and Venture Markets"
+  - id: canon-h-geo
+    resource: "/h-global-trade-systems-currency-hierarchies-and-geoeconomic-power.md"
+    title: "H. Global Trade Systems, Currency Hierarchies, and Geoeconomic Power"
+  - id: canon-i-inv
+    resource: "/i-innovation-finance-venture-liquidity-and-speculative-capital-formation.md"
+    title: "I. Innovation Finance, Venture Liquidity, and Speculative Capital Formation — The Macro Conditions Governing Innovation Funding and Technological Expansion"
+  - id: canon-j-nar
+    resource: "/j-information-liquidity-narrative-markets-and-attention-allocation-systems.md"
+    title: "J. Information Liquidity, Narrative Markets, and Attention Allocation Systems — How Financial Conditions Shape Visibility, Media Incentives, and Public-Reality Formation"
+  - id: canon-k-cri
+    resource: "/k-financial-instability-crisis-cascades-and-systemic-collapse-mechanics.md"
+    title: "K. Financial Instability, Crisis Cascades, and Systemic Collapse Mechanics — Failure Propagation, Contagion Dynamics, and Macro-System Breakdown Patterns"
+  - id: canon-l-dia
+    resource: "/l-macro-diagnostics-regime-detection-and-economic-intelligence-systems.md"
+    title: "L. Macro Diagnostics, Regime Detection, and Economic Intelligence Systems — Operational Frameworks for Interpreting Macro Signals and Detecting Structural Transitions"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039281"
+    title: "Stunspot’s Guide to Macroeconomics (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report M (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot’s Guide to Macroeconomics"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "M"
+x-cd-artifact-id: "M-STR"
+x-cd-volume: "Volume 4. J-M — Information Systems, Strategic Signaling, and Narrative Liquidity"
+---
 # M. Institutional Macro Strategy, Adaptive Positioning, and Strategic Coordination — Applying Macro Intelligence to Capital Allocation, Organizational Survival, and Strategic Action
 
 ## The Governing Proposition, Timing Asymmetry, and the Translation Stack
@@ -333,18 +402,18 @@ The 13-report Macro-Financial Systems canon functions as a single, unified opera
 
 | Canon ID | Owning Report | Artifact Title | Tier | Core Operational Function |
 | :---- | :---- | :---- | :---- | :---- |
-| **`A-ONT`** | Report A | Monetary Hierarchy & Balance-Sheet Frame | Tier 1 (Always-On) | Classifies monetary tier (reserves, deposits, repo, Eurodollars), enforces double-entry T-account conservation, and separates money, credit, collateral, and leverage. |
-| **`B-LIQ`** | Report B | Liquidity Physics & Funding Plumbing Diagnostic | Tier 1 (Always-On) | Maps reserve plumbing, repo/collateral velocity, SRF/ON RRP/FIMA/swap-line corridors, CIP basis (`x_t`), and NBFI/GVC liquidity drains. |
-| **`C-REG`** | Report C | Macro-Causal & Economic Regime Classification Card | Tier 1 (Always-On) | Identifies dominant macro regime, multi-layered cycle phase, Fisher/Taylor rate calibration, and endogenous vs. exogenous causal pathways. |
-| **`D-CBI`** | Report D | Central Bank Operating Framework & Intervention Card | Tier 2 (Domain Lens) | Audits floor vs. corridor mechanics (Fed/ECB/BoJ/PBoC), balance-sheet remittances, QT/QE constraints, LOLR/MMLR backstops, and forward-guidance credibility. |
-| **`E-FIS`** | Report E | Sovereign Fiscal Constraint & Debt-Dynamics Profile | Tier 2 (Domain Lens) | Evaluates `r - g` snowball math, Staged Fiscal Dominance (Stages 1–7), implicit/contingent liabilities, political capital allocation, and default/repression exits. |
-| **`F-CRD`** | Report F | Banking & Credit Allocation Constraint Profile | Tier 2 (Domain Lens) | Diagnoses endogenous deposit creation, deposit-beta/digital-run fragility, Basel III ratios (CET1/LCR/NSFR), `Ac` credit constraints, NBFI lines, and Minskyan leverage phases. |
-| **`G-APR`** | Report G | Asset Pricing Regime & Cross-Market Transmission Card | Tier 2 (Domain Lens) | Decomposes composite discount rates, stock-bond correlation flips, CRE/corporate refinancing walls, commodity carry curves, passive/GEX flows, and FX carry unwinds. |
-| **`H-GEO`** | Report H | Currency Hierarchy & Geoeconomic Vulnerability Profile | Tier 2 (Domain Lens) | Separates five-layer currency power, applies Mundell-Fleming trilemma vs. Rey's Global Financial Cycle dilemma, and maps sanctions, chokepoints, and EM sudden stops. |
-| **`I-INV`** | Report I | Innovation Finance & Venture Liquidity Regime Card | Tier 2 (Domain Lens) | Governs startup runway/burn-multiple math, preferred-stack decompression waterfalls, LP denominator-effect pacing, venture debt triggers, GPU-SPV obsolescence, and sovereign stacks. |
-| **`J-NAR`** | Report J | Information & Narrative Liquidity Diagnostic | Tier 2 (Domain Lens) | Audits narrative liquidity factors, ARA vs. AIA attention divergence, procyclical monitoring decay, SIR narrative-finance coupling, and social-media bank-run framing. |
-| **`K-CRI`** | Report K | Financial Instability & Crisis Cascade Profile | Tier 3 (Execution Gate) | Classifies Stress vs. Crisis vs. Collapse and Cascade Phases 1–9, separates illiquidity from insolvency, maps loss/margin spirals, and audits emergency intervention trade-offs. |
-| **`L-DIA`** | Report L | Macro Regime-Detection & Signal Diagnostic Packet | Tier 3 (Execution Gate) | Operationalizes 10 quantitative early-warning families (RS-DFM, RS-SVAR, GLI, CIP `x_t`, SWL, CCP margin, Credit Impulse, E-CSI, ACM, private-credit PIK/NAV). |
+| **`A-ONT`** | [Report A](./a-monetary-ontology-and-economic-reality-models.md) | Monetary Hierarchy & Balance-Sheet Frame | Tier 1 (Always-On) | Classifies monetary tier (reserves, deposits, repo, Eurodollars), enforces double-entry T-account conservation, and separates money, credit, collateral, and leverage. |
+| **`B-LIQ`** | [Report B](./b-liquidity-physics-and-global-capital-flow-dynamics.md) | Liquidity Physics & Funding Plumbing Diagnostic | Tier 1 (Always-On) | Maps reserve plumbing, repo/collateral velocity, SRF/ON RRP/FIMA/swap-line corridors, CIP basis (`x_t`), and NBFI/GVC liquidity drains. |
+| **`C-REG`** | [Report C](./c-macro-causal-architecture-and-economic-regime-theory.md) | Macro-Causal & Economic Regime Classification Card | Tier 1 (Always-On) | Identifies dominant macro regime, multi-layered cycle phase, Fisher/Taylor rate calibration, and endogenous vs. exogenous causal pathways. |
+| **`D-CBI`** | [Report D](./d-central-banking-systems-and-monetary-intervention-architecture.md) | Central Bank Operating Framework & Intervention Card | Tier 2 (Domain Lens) | Audits floor vs. corridor mechanics (Fed/ECB/BoJ/PBoC), balance-sheet remittances, QT/QE constraints, LOLR/MMLR backstops, and forward-guidance credibility. |
+| **`E-FIS`** | [Report E](./e-fiscal-states-sovereign-debt-and-political-capital-allocation.md) | Sovereign Fiscal Constraint & Debt-Dynamics Profile | Tier 2 (Domain Lens) | Evaluates `r - g` snowball math, Staged Fiscal Dominance (Stages 1–7), implicit/contingent liabilities, political capital allocation, and default/repression exits. |
+| **`F-CRD`** | [Report F](./f-banking-systems-credit-allocation-and-financial-intermediation.md) | Banking & Credit Allocation Constraint Profile | Tier 2 (Domain Lens) | Diagnoses endogenous deposit creation, deposit-beta/digital-run fragility, Basel III ratios (CET1/LCR/NSFR), `Ac` credit constraints, NBFI lines, and Minskyan leverage phases. |
+| **`G-APR`** | [Report G](./g-asset-pricing-regimes-and-cross-market-liquidity-transmission.md) | Asset Pricing Regime & Cross-Market Transmission Card | Tier 2 (Domain Lens) | Decomposes composite discount rates, stock-bond correlation flips, CRE/corporate refinancing walls, commodity carry curves, passive/GEX flows, and FX carry unwinds. |
+| **`H-GEO`** | [Report H](./h-global-trade-systems-currency-hierarchies-and-geoeconomic-power.md) | Currency Hierarchy & Geoeconomic Vulnerability Profile | Tier 2 (Domain Lens) | Separates five-layer currency power, applies Mundell-Fleming trilemma vs. Rey's Global Financial Cycle dilemma, and maps sanctions, chokepoints, and EM sudden stops. |
+| **`I-INV`** | [Report I](./i-innovation-finance-venture-liquidity-and-speculative-capital-formation.md) | Innovation Finance & Venture Liquidity Regime Card | Tier 2 (Domain Lens) | Governs startup runway/burn-multiple math, preferred-stack decompression waterfalls, LP denominator-effect pacing, venture debt triggers, GPU-SPV obsolescence, and sovereign stacks. |
+| **`J-NAR`** | [Report J](./j-information-liquidity-narrative-markets-and-attention-allocation-systems.md) | Information & Narrative Liquidity Diagnostic | Tier 2 (Domain Lens) | Audits narrative liquidity factors, ARA vs. AIA attention divergence, procyclical monitoring decay, SIR narrative-finance coupling, and social-media bank-run framing. |
+| **`K-CRI`** | [Report K](./k-financial-instability-crisis-cascades-and-systemic-collapse-mechanics.md) | Financial Instability & Crisis Cascade Profile | Tier 3 (Execution Gate) | Classifies Stress vs. Crisis vs. Collapse and Cascade Phases 1–9, separates illiquidity from insolvency, maps loss/margin spirals, and audits emergency intervention trade-offs. |
+| **`L-DIA`** | [Report L](./l-macro-diagnostics-regime-detection-and-economic-intelligence-systems.md) | Macro Regime-Detection & Signal Diagnostic Packet | Tier 3 (Execution Gate) | Operationalizes 10 quantitative early-warning families (RS-DFM, RS-SVAR, GLI, CIP `x_t`, SWL, CCP margin, Credit Impulse, E-CSI, ACM, private-credit PIK/NAV). |
 | **`M-STR`** | Report M | Institutional Macro Strategy & Coordination Playbook | Tier 3 (Execution Gate) | Converts regime diagnostics into exposure inventories, treasury buckets, CFPs, optionality structures, liquidity-safe hedges, and pre-authorized crisis governance. |
 
 ### Macro-Financial Lens-Trigger Routing Matrix (100% Canon Coverage)

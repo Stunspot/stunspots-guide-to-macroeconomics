@@ -1,7 +1,7 @@
 # Manifest — Stunspot’s Guide to Macroeconomics
 
-Updated: 2026-12-22  
-Version: 1.1 (initial v1.0 release: 2026-06-27)  
+Updated: 2026-12-24  
+Version: 1.2 (2026-12-24, OKF v0.3; v1.1 reconciliation: 2026-12-22; initial v1.0 release: 2026-06-27)  
 Repository: <https://github.com/Stunspot/stunspots-guide-to-macroeconomics>
 
 This manifest records the complete public repository structure, source-to-output mappings, operational artifact inventory, and knowledge-pack organization for *Stunspot’s Guide to Macroeconomics*. All **50 tracked repository files** are explicitly accounted for in this manifest.
@@ -111,3 +111,9 @@ This manifest records the complete public repository structure, source-to-output
 - Compiled packs and the omnibus are deterministically compiled with verbatim inclusion of all 13 source report bodies.
 - Report M unifies all 13 operational Canon Artifact IDs (`A-ONT` through `M-STR`) through a Unified Canon Artifact Registry and Lens-Trigger Routing Matrix.
 - `MANIFEST.md` and `manifest.json` account for 100% of tracked repository files; no local absolute source paths are included in the public repository.
+
+## OKF v0.3 Bundle Metadata & Build Tooling (`v1.2`)
+
+- `knowledge-packs/by-report/index.md` — OKF v0.3 bundle root metadata (`okf_version: "0.3"`, `license: CC-BY-4.0`) and catalog (`5 KB`)
+- `knowledge-packs/by-report/log.md` — OKF chronological update log (`1 KB`, no frontmatter)
+- `scripts/build_and_verify.py` — deterministic pack compiler and parity/OKF verifier (`--build` / `--check`)

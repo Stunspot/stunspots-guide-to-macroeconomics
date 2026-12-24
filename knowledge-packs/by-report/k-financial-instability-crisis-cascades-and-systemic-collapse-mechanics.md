@@ -1,3 +1,39 @@
+---
+type: Reference
+title: "K. Financial Instability, Crisis Cascades, and Systemic Collapse Mechanics — Failure Propagation, Contagion Dynamics, and Macro-System Breakdown Patterns"
+description: "Models leverage, contagion, forced selling, liquidity spirals, funding runs, and systemic breakdown patterns."
+tags:
+  - macroeconomics
+  - monetary-systems
+  - financial
+  - instability
+  - crisis
+  - cascades
+  - k-cri
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-j-nar
+    resource: "/j-information-liquidity-narrative-markets-and-attention-allocation-systems.md"
+    title: "J. Information Liquidity, Narrative Markets, and Attention Allocation Systems — How Financial Conditions Shape Visibility, Media Incentives, and Public-Reality Formation"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039281"
+    title: "Stunspot’s Guide to Macroeconomics (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report K (16 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot’s Guide to Macroeconomics"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "K"
+x-cd-artifact-id: "K-CRI"
+x-cd-volume: "Volume 4. J-M — Information Systems, Strategic Signaling, and Narrative Liquidity"
+---
 # K. Financial Instability, Crisis Cascades, and Systemic Collapse Mechanics — Failure Propagation, Contagion Dynamics, and Macro-System Breakdown Patterns
 
 The operational architecture of global financial systems is built upon a delicate alignment of maturity transformation, collateral valuation, and institutional trust. In normal operating regimes, these balance-sheet linkages function as shock absorbers, dispersing idiosyncratic losses through diversified interbank networks and capital markets. However, financial crises are fundamentally nonlinear phase transitions. During these transitions, liquidity, solvency, collateral value, leverage, and institutional credibility fail in a synchronized manner, at velocities that far outpace the capacity of private balance sheets to adjust.
@@ -433,16 +469,16 @@ These policy designs are complicated by a series of fragile assumptions and expl
 
 ## Applied Handoff: Macro Diagnostics, Regime Detection, and Economic Intelligence Systems
 
-This pathology atlas maps the structural failure modes of the global financial system, providing the analytical foundation for **Report L: Macro Diagnostics, Regime Detection, and Economic Intelligence Systems**. While Report K establishes the mechanics, propagation paths, and feedback loops of systemic crises, Report L converts these structural insights into a functioning early-warning framework.
+This pathology atlas maps the structural failure modes of the global financial system, providing the analytical foundation for **[Report L](./l-macro-diagnostics-regime-detection-and-economic-intelligence-systems.md): Macro Diagnostics, Regime Detection, and Economic Intelligence Systems**. While Report K establishes the mechanics, propagation paths, and feedback loops of systemic crises, [Report L](./l-macro-diagnostics-regime-detection-and-economic-intelligence-systems.md) converts these structural insights into a functioning early-warning framework.
 
-To achieve this, Report L inherits several key elements from this analysis:
+To achieve this, [Report L](./l-macro-diagnostics-regime-detection-and-economic-intelligence-systems.md) inherits several key elements from this analysis:
 
 * **The temporal phases of the Crisis Cascade Architecture Map (Table 1):** These phases will define the transition thresholds in the diagnostic dashboard, mapping how a system moves from vulnerability accumulation to active run and fire-sale regimes.
 * **The diagnostic indicators from the Banking, Currency, and Sovereign Default Matrices (Tables 2, 3, and 4):** These indicators will define the primary inputs for live economic intelligence systems, monitoring variables such as digital deposit velocity, cross-currency basis spreads, and the domestic-to-foreign composition of sovereign debt holders.
 * **The feedback metrics of the Liquidity Spiral and Margin Cascade Models (Tables 5 and 6):** These metrics will serve as systemic risk amplifiers, utilizing shock transmission matrices and eigenvalue monitoring to detect when liquidity spirals are becoming self-sustaining.
 * **The structural parameters of the Systemic Leverage and Collateral Scarcity Maps (Tables 7 and 9):** These parameters will define the hidden risk exposures monitored by the dashboard, tracking opaque bank exposures to NBFIs, private credit valuation opacity, and rehypothecated collateral chain failures.
 
-By integrating these inherited concepts, Report L will build the diagnostic tools required to identify and monitor these pathological regimes before they become obvious to the broader market, bridging the gap between historical pathology and real-time risk management.
+By integrating these inherited concepts, [Report L](./l-macro-diagnostics-regime-detection-and-economic-intelligence-systems.md) will build the diagnostic tools required to identify and monitor these pathological regimes before they become obvious to the broader market, bridging the gap between historical pathology and real-time risk management.
 
 ## Canon Operational Artifact: Financial Instability & Crisis Cascade Profile (`K-CRI`)
 
