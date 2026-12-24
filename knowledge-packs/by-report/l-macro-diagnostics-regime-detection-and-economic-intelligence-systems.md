@@ -1,3 +1,39 @@
+---
+type: Playbook
+title: "L. Macro Diagnostics, Regime Detection, and Economic Intelligence Systems — Operational Frameworks for Interpreting Macro Signals and Detecting Structural Transitions"
+description: "Converts the canon into diagnostic practice: regime detection, signal interpretation, nowcasting, stress indicators, and intelligence systems."
+tags:
+  - macroeconomics
+  - monetary-systems
+  - macro
+  - diagnostics
+  - regime
+  - detection
+  - l-dia
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-k-cri
+    resource: "/k-financial-instability-crisis-cascades-and-systemic-collapse-mechanics.md"
+    title: "K. Financial Instability, Crisis Cascades, and Systemic Collapse Mechanics — Failure Propagation, Contagion Dynamics, and Macro-System Breakdown Patterns"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039281"
+    title: "Stunspot’s Guide to Macroeconomics (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report L (13 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot’s Guide to Macroeconomics"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "L"
+x-cd-artifact-id: "L-DIA"
+x-cd-volume: "Volume 4. J-M — Information Systems, Strategic Signaling, and Narrative Liquidity"
+---
 # L. Macro Diagnostics, Regime Detection, and Economic Intelligence Systems — Operational Frameworks for Interpreting Macro Signals and Detecting Structural Transitions
 
 A fundamental challenge of macroeconomic diagnostics lies in the state-dependent nature of financial and real economy signals. An identical signal, such as a sharp depreciation of a currency or a rapid expansion of commercial credit, carries fundamentally divergent implications depending on the prevailing macroeconomic regime, active transmission channels, and systemic constraints. When a financial system is highly capitalized and unconstrained, a credit expansion reflects productive investment and real economic growth; conversely, within a highly leveraged, financially constrained regime, the same expansion can signal distress borrowing, speculative positioning, and a compounding build-up of systemic vulnerability. Macro diagnostics is therefore not the mechanical monitoring of isolated indicators. It is the disciplined extraction of regime-aware signals from noisy, high-dimensional datasets, oriented toward identifying structural transitions before they manifest as systemic crises.
@@ -409,7 +445,7 @@ To convert these diverse price and quantity signals into a cohesive economic int
 
 ## Applied Handoff to Report M: Institutional Macro Strategy, Adaptive Positioning, and Strategic Coordination
 
-The ten diagnostic signal families established in this report—spanning RS-DFM turning-point probabilities, RS-SVAR financial-constraint states, BIS global liquidity, CIP cross-currency basis spreads, IMF systemwide encumbrance, CCP margin velocity, credit impulse, SLOOS/E-CSI credit supply, ACM term-structure decompositions, and private-credit PIK/NAV discounts—supply the live trigger architecture for **Report M: Institutional Macro Strategy, Adaptive Positioning, and Strategic Coordination**. Report M converts these verified early-warning thresholds into pre-authorized treasury buffers, portfolio rotations, supply-chain hedges, and cross-functional governance mandates before adverse regimes eliminate institutional optionality.
+The ten diagnostic signal families established in this report—spanning RS-DFM turning-point probabilities, RS-SVAR financial-constraint states, BIS global liquidity, CIP cross-currency basis spreads, IMF systemwide encumbrance, CCP margin velocity, credit impulse, SLOOS/E-CSI credit supply, ACM term-structure decompositions, and private-credit PIK/NAV discounts—supply the live trigger architecture for **[Report M](./m-institutional-macro-strategy-adaptive-positioning-and-strategic-coordination.md): Institutional Macro Strategy, Adaptive Positioning, and Strategic Coordination**. [Report M](./m-institutional-macro-strategy-adaptive-positioning-and-strategic-coordination.md) converts these verified early-warning thresholds into pre-authorized treasury buffers, portfolio rotations, supply-chain hedges, and cross-functional governance mandates before adverse regimes eliminate institutional optionality.
 
 ## Canon Operational Artifact: Macro Regime-Detection & Signal Diagnostic Packet (`L-DIA`)
 
@@ -419,7 +455,7 @@ The ten diagnostic signal families established in this report—spanning RS-DFM 
 | **Activation Tier** | Tier 3 (Crisis, Diagnostic & Execution Gate) |
 | **Trigger Conditions** | Real-time turning-point detection, distinguishing supply vs. demand credit tightening, interpreting bond yields (rate path vs. term premium), offshore USD swap-basis warning checks, CCP intraday margin stress, private-credit mark-to-model lag diagnostics, or setting quantitative Early Warning Indicator thresholds. |
 | **Required Inputs** | RS-DFM smoothed state probability, RS-SVAR leverage/constraint percentile, BIS GLI growth, cross-currency basis (`x_t`), SWL encumbrance, CCP margin velocity, credit impulse (`Delta^2 C_t / Y_t`), SLOOS/E-CSI, ACM term-premium decomposition, and BDC NAV discount / PIK ratio. |
-| **Core Diagnostic Procedure** | (1) Anchor raw signals to the active macro regime before assigning directional meaning; (2) verify quantitative identities (CIP `x_t`, credit impulse, ACM decomposition); (3) test which of the 10 Diagnostic Matrix alarm boundaries have tripped or are approaching threshold; (4) route tripped alarms into Report M's pre-authorized execution triggers. |
+| **Core Diagnostic Procedure** | (1) Anchor raw signals to the active macro regime before assigning directional meaning; (2) verify quantitative identities (CIP `x_t`, credit impulse, ACM decomposition); (3) test which of the 10 Diagnostic Matrix alarm boundaries have tripped or are approaching threshold; (4) route tripped alarms into [Report M](./m-institutional-macro-strategy-adaptive-positioning-and-strategic-coordination.md)'s pre-authorized execution triggers. |
 | **Required Output Contract** | Regime-contextualized signal packet across active diagnostic families, tripped alarm boundaries, false-positive/lag warnings (such as private-credit mark lag), and direct execution-trigger handoff to `M-STR`. |
 
 ## Primary Anchor Bibliography

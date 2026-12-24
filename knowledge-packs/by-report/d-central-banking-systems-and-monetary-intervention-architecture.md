@@ -1,3 +1,39 @@
+---
+type: Reference
+title: "D. Central Banking Systems & Monetary Intervention Architecture — Institutional Monetary Control, Policy Instruments, and Liquidity Management Systems"
+description: "Maps central-bank operating systems, reserves, interest-rate control, emergency facilities, QE/QT, swap lines, and liquidity backstops."
+tags:
+  - macroeconomics
+  - monetary-systems
+  - central
+  - banking
+  - monetary
+  - intervention
+  - d-cbi
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-c-reg
+    resource: "/c-macro-causal-architecture-and-economic-regime-theory.md"
+    title: "C. Macro-Causal Architecture & Economic Regime Theory — A Systems-Level Framework for Economic Cycles, Regime Shifts, and Structural Transitions"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039281"
+    title: "Stunspot’s Guide to Macroeconomics (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report D (15 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot’s Guide to Macroeconomics"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "D"
+x-cd-artifact-id: "D-CBI"
+x-cd-volume: "Volume 2. D-F — Monetary Governance, Institutional Control, and Policy Transmission"
+---
 # D. Central Banking Systems & Monetary Intervention Architecture — Institutional Monetary Control, Policy Instruments, and Liquidity Management Systems
 
 ## Monetary Authority and the Settlement Hierarchy: From Ontology to Market Constraint
@@ -172,7 +208,7 @@ Rather than relying solely on aggregate interest rate adjustments, the PBoC depl
 
 Because the U.S. dollar serves as the primary currency for global trade and finance, offshore financial institutions require access to dollar funding to manage their dollar-denominated assets. In the absence of domestic dollar deposits, these foreign banks rely on wholesale market transactions, specifically foreign exchange (FX) swaps and cross-currency basis swaps, to fund their dollar balance sheets. Under normal market conditions, the pricing of these swap markets is governed by Covered Interest Rate Parity (CIP), a no-arbitrage condition stating that the interest rate differential between two currencies should equal the difference between the spot and forward exchange rates.
 
-However, during periods of systemic financial stress, structural frictions and regulatory balance-sheet constraints prevent arbitrageurs from operating effectively, leading to a breakdown in CIP. This deviation is reflected in a non-zero cross-currency basis, which measures the premium or discount associated with borrowing dollars indirectly via the swap market relative to borrowing them directly in the cash market. The relationship is characterized by the pricing formula (consistent with Report B):
+However, during periods of systemic financial stress, structural frictions and regulatory balance-sheet constraints prevent arbitrageurs from operating effectively, leading to a breakdown in CIP. This deviation is reflected in a non-zero cross-currency basis, which measures the premium or discount associated with borrowing dollars indirectly via the swap market relative to borrowing them directly in the cash market. The relationship is characterized by the pricing formula (consistent with [Report B](./b-liquidity-physics-and-global-capital-flow-dynamics.md)):
 
 ```text
 1 + y_USD_t = (1 + y*_t + x_t) × (S_t / F_t)
@@ -221,7 +257,7 @@ This outflow interacts with bank balance-sheet constraints and Basel III regulat
 LCR = High-Quality Liquid Assets (HQLA) / Total Net Cash Outflows over 30 Days >= 100%
 ```
 
-Under Basel III LCR guidelines (consistent with Report F), different deposit classes carry sharply distinct 30-day stress run-off rates:
+Under Basel III LCR guidelines (consistent with [Report F](./f-banking-systems-credit-allocation-and-financial-intermediation.md)), different deposit classes carry sharply distinct 30-day stress run-off rates:
 
 * **Stable Fully Insured Retail Deposits**: Categorized as stable funding, carrying low run-off assumptions (`3%` under U.S. LCR rules for fully insured transactional retail accounts; `3%–5%` in the Basel III baseline).
 * **Less-Stable / Uninsured Retail Deposits**: Receive a `10%` run-off assumption.
@@ -347,7 +383,7 @@ Report D supplies the Tier 2 domain lens `D-CBI` for diagnosing monetary policy 
 
 ## Handoff Note to Report E: Fiscal States, Sovereign Debt, and Political Capital Allocation
 
-Central bank operating losses, deferred assets, and emergency sovereign bond backstops lead directly into the consolidated public balance sheet. **Report E: Fiscal States, Sovereign Debt, and Political Capital Allocation** takes up the other half of the sovereign ledger—mapping taxation capacity, debt-sustainability arithmetic, fiscal dominance stages, and political resource allocation.
+Central bank operating losses, deferred assets, and emergency sovereign bond backstops lead directly into the consolidated public balance sheet. **[Report E](./e-fiscal-states-sovereign-debt-and-political-capital-allocation.md): Fiscal States, Sovereign Debt, and Political Capital Allocation** takes up the other half of the sovereign ledger—mapping taxation capacity, debt-sustainability arithmetic, fiscal dominance stages, and political resource allocation.
 
 ## Primary Anchor Bibliography
 

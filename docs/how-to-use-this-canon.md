@@ -13,8 +13,8 @@ It is **not** a live macro dashboard, **not** a live market-data feed, and **not
 
 ## A Reliable Use Loop
 
-1. **Choose the smallest useful unit.** Start with the specific volume pack(s) or individual reports (`48–85 KB` each) your question requires rather than defaulting to the full `832 KB` omnibus unless your workspace handles single-file corpora cleanly.
-2. **Check platform file-size, count, retention, and privacy limits.** The 4 compiled packs range from `170 KB` to `297 KB` (`832 KB` total). Before uploading proprietary balance-sheet, treasury, or portfolio figures alongside the canon, check your workspace’s privacy and training policies.
+1. **Choose the smallest useful unit.** Start with the specific volume pack(s) or individual reports (`50–87 KB` each) your question requires rather than defaulting to the full `839 KB` omnibus unless your workspace handles single-file corpora cleanly.
+2. **Check platform file-size, count, retention, and privacy limits.** The 4 compiled packs range from `171 KB` to `300 KB` (`839 KB` total). Before uploading proprietary balance-sheet, treasury, or portfolio figures alongside the canon, check your workspace’s privacy and training policies.
 3. **Upload or index and confirm complete ingestion.** Confirm the platform accepted every file completely without silent truncation or rejection.
 4. **Frame the task.** Paste a Starter Instruction so the model holds Tier 1 framing (`A-ONT`, `B-LIQ`, `C-REG`) silently backstage, activates only 1–3 Tier 2/Tier 3 lenses via Report M’s routing matrix, and reports verified balance-sheet or formula math.
 5. **Run a domain smoke test.** Ask one realistic macro-financial question that should invoke a named Report and Canon ID (for example, testing `E-FIS`, `G-APR`, and `M-STR` on a debt-snowball plus fiscal-dominance treasury scenario). Confirm the model applies canon mechanics and explicit triggers instead of generic headline commentary.
@@ -24,7 +24,7 @@ It is **not** a live macro dashboard, **not** a live market-data feed, and **not
 
 ## Recommended Default
 
-For most AI/RAG workflows, upload the **four compiled packs** (`832 KB` total) from [compiled packs](https://github.com/Stunspot/stunspots-guide-to-macroeconomics/tree/main/knowledge-packs/compiled-packs):
+For most AI/RAG workflows, upload the **four compiled packs** (`839 KB` total) from [compiled packs](https://github.com/Stunspot/stunspots-guide-to-macroeconomics/tree/main/knowledge-packs/compiled-packs):
 
 ```text
 knowledge-packs/compiled-packs/
@@ -40,16 +40,16 @@ Reports in `knowledge-packs/by-report/` are canonical source authority. Compiled
 
 | Format | Files | Verified Size | Path | Best For | Trade-off |
 |---|---:|---|---|---|---|
-| Source reports | 13 | `827 KB` total (`48–85 KB` each) | [Open source reports](https://github.com/Stunspot/stunspots-guide-to-macroeconomics/tree/main/knowledge-packs/by-report) | Canonical authority; precise retrieval, selective upload, citation, editing, and report-level review. | More files to upload if loading the full canon. |
-| Compiled packs | 4 | `832 KB` total (`170–297 KB` each) | [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-macroeconomics/tree/main/knowledge-packs/compiled-packs) | Default AI/RAG setup, project knowledge uploads, and file-count-limited workspaces. | Slightly larger per-file chunks (`297 KB` max in Vol. 4). |
-| Omnibus | 1 | `832 KB` | [Open omnibus](https://github.com/Stunspot/stunspots-guide-to-macroeconomics/tree/main/knowledge-packs/omnibus) | One-file import, local archive, full-corpus search, and strong long-context systems. | Least granular retrieval boundary. |
+| Source reports | 13 | `853 KB` total (`50–87 KB` each) | [Open source reports](https://github.com/Stunspot/stunspots-guide-to-macroeconomics/tree/main/knowledge-packs/by-report) | Canonical authority; precise retrieval, selective upload, citation, editing, and report-level review. | More files to upload if loading the full canon. |
+| Compiled packs | 4 | `839 KB` total (`171–300 KB` each) | [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-macroeconomics/tree/main/knowledge-packs/compiled-packs) | Default AI/RAG setup, project knowledge uploads, and file-count-limited workspaces. | Slightly larger per-file chunks (`300 KB` max in Vol. 4). |
+| Omnibus | 1 | `839 KB` | [Open omnibus](https://github.com/Stunspot/stunspots-guide-to-macroeconomics/tree/main/knowledge-packs/omnibus) | One-file import, local archive, full-corpus search, and strong long-context systems. | Least granular retrieval boundary. |
 | Release archive | 1 ZIP | Full repository package | [Download latest release](https://github.com/Stunspot/stunspots-guide-to-macroeconomics/releases/latest) | Desktop download with no Git required. | Requires unzipping before upload. |
 
 ---
 
 ## Troubleshooting and Recovery
 
-- **Upload rejected or silently truncated:** Step down **Omnibus (`832 KB`) → Compiled Packs (`170–297 KB`; Vol. 4 is `297 KB`) → Individual Reports (`48–85 KB`)**.
+- **Upload rejected or silently truncated:** Step down **Omnibus (`839 KB`) → Compiled Packs (`171–300 KB`; Vol. 4 is `300 KB`) → Individual Reports (`50–87 KB`)**.
 - **Model ignores the canon or gives flat headline commentary:** Narrow loaded files to the 1–3 relevant source reports, explicitly name the Report letter and Canon ID (for example, `Report E / E-FIS` or `Report K / K-CRI`), and include the Starter Instruction.
 - **Output becomes bloated checklist theater:** Tell the model to enforce Report M’s Anti-Bureaucracy Rule—keep Tier 1 (`A-ONT`, `B-LIQ`, `C-REG`) silent backstage and fire only the 1–3 Tier 2/Tier 3 lenses whose causal machinery changes the decision.
 - **Duplicate retrieval hits in custom RAG:** Index **one** format tier only (source reports *or* compiled packs *or* omnibus) unless your pipeline tracks pack type and deduplicates repeated text.
@@ -115,7 +115,7 @@ For retrieval pipelines, prefer chunking by headings, indexing only one packagin
 ```json
 {
   "canon": "Stunspot’s Guide to Macroeconomics",
-  "version": "1.1",
+  "version": "1.2",
   "report_code": "A-M",
   "canon_artifact_id": "A-ONT..M-STR",
   "report_title": "canonical report title",

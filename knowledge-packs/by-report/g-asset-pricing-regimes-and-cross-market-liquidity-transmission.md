@@ -1,3 +1,39 @@
+---
+type: Reference
+title: "G. Asset Pricing Regimes & Cross-Market Liquidity Transmission — How Liquidity Conditions Shape Equities, Bonds, Real Estate, Commodities, and Venture Markets"
+description: "Links macro-liquidity and policy regimes to valuation, risk premia, cross-asset behavior, duration sensitivity, and market structure."
+tags:
+  - macroeconomics
+  - monetary-systems
+  - asset
+  - pricing
+  - regimes
+  - cross-market
+  - g-apr
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-f-crd
+    resource: "/f-banking-systems-credit-allocation-and-financial-intermediation.md"
+    title: "F. Banking Systems, Credit Allocation, and Financial Intermediation — The Operational Architecture of Credit Creation and Capital Distribution"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039281"
+    title: "Stunspot’s Guide to Macroeconomics (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report G (11 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot’s Guide to Macroeconomics"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "G"
+x-cd-artifact-id: "G-APR"
+x-cd-volume: "Volume 3. G-I — Market Structure, Asset Regimes, and Capital Coordination"
+---
 # G. Asset Pricing Regimes & Cross-Market Liquidity Transmission — How Liquidity Conditions Shape Equities, Bonds, Real Estate, Commodities, and Venture Markets
 
 ## Domain Orientation: From Credit Intermediation to Asset Price Formation
@@ -492,14 +528,14 @@ To establish a consistent, reusable framework for subsequent analyses of global 
 
 The analysis of cross-market liquidity transmission and asset pricing regimes demonstrates that a market price is never a local, isolated fundamental value. Instead, it is a highly path-dependent expression of the global plumbing of funding, collateral, and intermediary leverage.
 
-This systematic understanding serves as the direct transition into **Report H: Global Trade Systems, Currency Hierarchies, and Geoeconomic Power**. Report H inherits several core concepts established in this report:
+This systematic understanding serves as the direct transition into **[Report H](./h-global-trade-systems-currency-hierarchies-and-geoeconomic-power.md): Global Trade Systems, Currency Hierarchies, and Geoeconomic Power**. [Report H](./h-global-trade-systems-currency-hierarchies-and-geoeconomic-power.md) inherits several core concepts established in this report:
 
 * **Dollar Strength as Global Financial Tightening:** The US dollar acts as the primary global funding currency. When the dollar appreciates, the synthetic dollar funding premium priced via the cross-currency basis swap market expands, imposing a mechanical capital constraint on non-US banks and sovereign borrowers.
 * **Reserve Currencies as Collateral Regimes:** Sovereign bond markets are not just local debt systems; they function as global collateral anchors. A contraction in global dealer balance-sheet capacity directly reduces the collateral utility of non-reserve currencies, enforcing a strict hierarchy of liquid safety.
 * **FX Hedging Costs as Asset-Allocation Constraints:** Shifting US-foreign rate differentials alter the FX hedging math for international pension funds. When the cost of hedging exceeds domestic yields, foreign investors are forced to either divest their US holdings or bear unhedged currency risk, transforming currency volatility into equity and bond market selloffs.
 * **Sovereign Spreads as Geopolitical Autonomy Constraints:** For emerging market economies (EMEs), a shallow FX market and reliance on external dollar-denominated debt limit their monetary policy independence. When global liquidity contracts, EMEs are forced to move their policy rates in lockstep with the Federal Reserve to defend their balance sheets, highlighting the geopolitical power embedded in the global currency hierarchy.
 
-Report H will pick up where this report ends: asset pricing regimes are not domestic market stories. They are global capital-flow maps shaped by the structural realities of currency hierarchies, global trade networks, and geoeconomic power.
+[Report H](./h-global-trade-systems-currency-hierarchies-and-geoeconomic-power.md) will pick up where this report ends: asset pricing regimes are not domestic market stories. They are global capital-flow maps shaped by the structural realities of currency hierarchies, global trade networks, and geoeconomic power.
 
 ## Canon Operational Artifact: Asset Pricing Regime & Cross-Market Transmission Card (`G-APR`)
 

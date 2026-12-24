@@ -182,7 +182,7 @@ Rather than relying solely on aggregate interest rate adjustments, the PBoC depl
 
 Because the U.S. dollar serves as the primary currency for global trade and finance, offshore financial institutions require access to dollar funding to manage their dollar-denominated assets. In the absence of domestic dollar deposits, these foreign banks rely on wholesale market transactions, specifically foreign exchange (FX) swaps and cross-currency basis swaps, to fund their dollar balance sheets. Under normal market conditions, the pricing of these swap markets is governed by Covered Interest Rate Parity (CIP), a no-arbitrage condition stating that the interest rate differential between two currencies should equal the difference between the spot and forward exchange rates.
 
-However, during periods of systemic financial stress, structural frictions and regulatory balance-sheet constraints prevent arbitrageurs from operating effectively, leading to a breakdown in CIP. This deviation is reflected in a non-zero cross-currency basis, which measures the premium or discount associated with borrowing dollars indirectly via the swap market relative to borrowing them directly in the cash market. The relationship is characterized by the pricing formula (consistent with Report B):
+However, during periods of systemic financial stress, structural frictions and regulatory balance-sheet constraints prevent arbitrageurs from operating effectively, leading to a breakdown in CIP. This deviation is reflected in a non-zero cross-currency basis, which measures the premium or discount associated with borrowing dollars indirectly via the swap market relative to borrowing them directly in the cash market. The relationship is characterized by the pricing formula (consistent with [Report B](../by-report/b-liquidity-physics-and-global-capital-flow-dynamics.md)):
 
 ```text
 1 + y_USD_t = (1 + y*_t + x_t) × (S_t / F_t)
@@ -231,7 +231,7 @@ This outflow interacts with bank balance-sheet constraints and Basel III regulat
 LCR = High-Quality Liquid Assets (HQLA) / Total Net Cash Outflows over 30 Days >= 100%
 ```
 
-Under Basel III LCR guidelines (consistent with Report F), different deposit classes carry sharply distinct 30-day stress run-off rates:
+Under Basel III LCR guidelines (consistent with [Report F](#f-banking-systems-credit-allocation-and-financial-intermediation--the-operational-architecture-of-credit-creation-and-capital-distribution)), different deposit classes carry sharply distinct 30-day stress run-off rates:
 
 * **Stable Fully Insured Retail Deposits**: Categorized as stable funding, carrying low run-off assumptions (`3%` under U.S. LCR rules for fully insured transactional retail accounts; `3%–5%` in the Basel III baseline).
 * **Less-Stable / Uninsured Retail Deposits**: Receive a `10%` run-off assumption.
@@ -357,7 +357,7 @@ Report D supplies the Tier 2 domain lens `D-CBI` for diagnosing monetary policy 
 
 ## Handoff Note to Report E: Fiscal States, Sovereign Debt, and Political Capital Allocation
 
-Central bank operating losses, deferred assets, and emergency sovereign bond backstops lead directly into the consolidated public balance sheet. **Report E: Fiscal States, Sovereign Debt, and Political Capital Allocation** takes up the other half of the sovereign ledger—mapping taxation capacity, debt-sustainability arithmetic, fiscal dominance stages, and political resource allocation.
+Central bank operating losses, deferred assets, and emergency sovereign bond backstops lead directly into the consolidated public balance sheet. **[Report E](#e-fiscal-states-sovereign-debt-and-political-capital-allocation--government-spending-systems-debt-structures-and-fiscal-constraint-dynamics): Fiscal States, Sovereign Debt, and Political Capital Allocation** takes up the other half of the sovereign ledger—mapping taxation capacity, debt-sustainability arithmetic, fiscal dominance stages, and political resource allocation.
 
 ## Primary Anchor Bibliography
 
@@ -1054,25 +1054,25 @@ Conversely, an emerging market sovereign with low Currency Hierarchy (H) and wea
 
 ## Applied Handoff to Report F: Banking Systems, Credit Allocation, and Financial Intermediation
 
-The analysis of the fiscal state and sovereign debt dynamics establishes the primary assets and liabilities that govern the commercial banking system. **Report F: Banking Systems, Credit Allocation, and Financial Intermediation** must inherit and build upon these structural linkages:
+The analysis of the fiscal state and sovereign debt dynamics establishes the primary assets and liabilities that govern the commercial banking system. **[Report F](#f-banking-systems-credit-allocation-and-financial-intermediation--the-operational-architecture-of-credit-creation-and-capital-distribution): Banking Systems, Credit Allocation, and Financial Intermediation** must inherit and build upon these structural linkages:
 
 ### 1. Sovereign Bonds as HQLA and Collateral
 
-Report F must operationalize how government bonds serve as the foundational category of High-Quality Liquid Assets (HQLA) for satisfying Basel III Liquidity Coverage Ratios (LCR). These bonds act as the primary collateral in wholesale repo markets, which are intermediated by primary dealers and cleared through central clearing houses (e.g., FICC-GSD). Changes in Treasury issuance volume, maturity structure, or market liquidity alter the supply of this collateral, directly affecting bank funding, liquidity creation, and the transmission of short-term interest rates.
+[Report F](#f-banking-systems-credit-allocation-and-financial-intermediation--the-operational-architecture-of-credit-creation-and-capital-distribution) must operationalize how government bonds serve as the foundational category of High-Quality Liquid Assets (HQLA) for satisfying Basel III Liquidity Coverage Ratios (LCR). These bonds act as the primary collateral in wholesale repo markets, which are intermediated by primary dealers and cleared through central clearing houses (e.g., FICC-GSD). Changes in Treasury issuance volume, maturity structure, or market liquidity alter the supply of this collateral, directly affecting bank funding, liquidity creation, and the transmission of short-term interest rates.
 
 ### 2. The Benchmark Curve and Bank Asset Pricing
 
-Sovereign bond yields establish the risk-free benchmark curve against which banks price all private assets, mortgages, and corporate loans. Report F must analyze how changes in the sovereign term premium and auction bid-to-cover ratios transmit to the private sector, shifting the cost of credit and bank capital allocation.
+Sovereign bond yields establish the risk-free benchmark curve against which banks price all private assets, mortgages, and corporate loans. [Report F](#f-banking-systems-credit-allocation-and-financial-intermediation--the-operational-architecture-of-credit-creation-and-capital-distribution) must analyze how changes in the sovereign term premium and auction bid-to-cover ratios transmit to the private sector, shifting the cost of credit and bank capital allocation.
 
 ### 3. The Sovereign-Bank Doom Loop and Regulatory Risk Weights
 
-Under current Basel regulations, sovereign bonds enjoy a zero-risk weight privilege, meaning banks do not have to hold regulatory capital against their portfolios of domestic government debt. This regulatory carve-out incentivizes home bias, concentrating sovereign risk on bank balance sheets. Report F should examine how sovereign downgrades or restructuring default events spill over to the banking system, potentially triggering banking crises and forcing state-funded bank rescues.
+Under current Basel regulations, sovereign bonds enjoy a zero-risk weight privilege, meaning banks do not have to hold regulatory capital against their portfolios of domestic government debt. This regulatory carve-out incentivizes home bias, concentrating sovereign risk on bank balance sheets. [Report F](#f-banking-systems-credit-allocation-and-financial-intermediation--the-operational-architecture-of-credit-creation-and-capital-distribution) should examine how sovereign downgrades or restructuring default events spill over to the banking system, potentially triggering banking crises and forcing state-funded bank rescues.
 
 ### 4. Deposit Creation and Central Bank Reserves
 
 Fiscal deficits and government spending directly alter the banking system's balance sheet structure. When the treasury spends, it shifts funds from its account at the central bank (e.g., the Treasury General Account) to commercial bank reserves, creating new bank deposits in the process.
 
-Conversely, tax collection and Treasury debt issuance drain bank deposits and commercial bank reserves. Report F must inherit these monetary mechanics to analyze how fiscal-monetary coordination and debt management operations shape banking system liquidity and private credit expansion.
+Conversely, tax collection and Treasury debt issuance drain bank deposits and commercial bank reserves. [Report F](#f-banking-systems-credit-allocation-and-financial-intermediation--the-operational-architecture-of-credit-creation-and-capital-distribution) must inherit these monetary mechanics to analyze how fiscal-monetary coordination and debt management operations shape banking system liquidity and private credit expansion.
 
 ## Canon Operational Artifact: Sovereign Fiscal Constraint & Debt-Dynamics Profile (`E-FIS`)
 
@@ -1631,15 +1631,15 @@ This model relies on loose monetary policy and public IPO exit windows. When mon
 
 ## Applied Handoff to Report G: Asset Pricing Regimes & Cross-Market Liquidity Transmission
 
-This report's exploration of credit creation and capital distribution provides the structural foundation for **Report G: Asset Pricing Regimes & Cross-Market Liquidity Transmission**. To maintain analytical continuity across the Macro-Financial Systems canon, Report G must inherit and expand upon several core concepts:
+This report's exploration of credit creation and capital distribution provides the structural foundation for **[Report G](../by-report/g-asset-pricing-regimes-and-cross-market-liquidity-transmission.md): Asset Pricing Regimes & Cross-Market Liquidity Transmission**. To maintain analytical continuity across the Macro-Financial Systems canon, [Report G](../by-report/g-asset-pricing-regimes-and-cross-market-liquidity-transmission.md) must inherit and expand upon several core concepts:
 
-1. **Leverage as Asset-Demand Fuel**: Report G should treat asset prices not merely as discounted cash flows, but as credit-allocation regimes. Systemic leverage, generated via repo rehypothecation and bank-provided prime brokerage lines, directly fuels asset-demand curves.
-2. **The Bank-Nonbank Nexus as a Liquidity Conduit**: Report G must incorporate the structural risk asymmetry defined in Report F: when asset markets correct, credit risk remains with the NBFIs, but liquidity risk is transferred back to the banking perimeter as funds draw down committed credit lines.
-3. **Refinancing Walls as Valuation Triggers**: The corporate and CRE refinancing walls (exceeding 1.5 trillion USD in maturing CRE debt across 2026–2027) must be treated in Report G as the primary triggers that convert book-value appraisal lags into realized market prices.
-4. **Private Credit Opacity as Valuation Lag**: The quarterly model-based marks used in private credit hide emerging credit distress. Report G should utilize this pricing lag to analyze the valuation divergence between public and private asset classes during macroeconomic transitions.
+1. **Leverage as Asset-Demand Fuel**: [Report G](../by-report/g-asset-pricing-regimes-and-cross-market-liquidity-transmission.md) should treat asset prices not merely as discounted cash flows, but as credit-allocation regimes. Systemic leverage, generated via repo rehypothecation and bank-provided prime brokerage lines, directly fuels asset-demand curves.
+2. **The Bank-Nonbank Nexus as a Liquidity Conduit**: [Report G](../by-report/g-asset-pricing-regimes-and-cross-market-liquidity-transmission.md) must incorporate the structural risk asymmetry defined in Report F: when asset markets correct, credit risk remains with the NBFIs, but liquidity risk is transferred back to the banking perimeter as funds draw down committed credit lines.
+3. **Refinancing Walls as Valuation Triggers**: The corporate and CRE refinancing walls (exceeding 1.5 trillion USD in maturing CRE debt across 2026–2027) must be treated in [Report G](../by-report/g-asset-pricing-regimes-and-cross-market-liquidity-transmission.md) as the primary triggers that convert book-value appraisal lags into realized market prices.
+4. **Private Credit Opacity as Valuation Lag**: The quarterly model-based marks used in private credit hide emerging credit distress. [Report G](../by-report/g-asset-pricing-regimes-and-cross-market-liquidity-transmission.md) should utilize this pricing lag to analyze the valuation divergence between public and private asset classes during macroeconomic transitions.
 5. **Sovereign Bonds as the Collateral Anchor**: Because sovereign government debt functions as the foundational risk-free collateral for repo markets and bank HQLA portfolios, fluctuations in sovereign yields directly alter the borrowing capacity and discount rates applied to all downstream financial assets.
 
-Through these inherited channels, Report G will demonstrate how changes in the credit-allocation machinery are transmitted across global financial markets, shaping asset-pricing regimes and cross-market liquidity.
+Through these inherited channels, [Report G](../by-report/g-asset-pricing-regimes-and-cross-market-liquidity-transmission.md) will demonstrate how changes in the credit-allocation machinery are transmitted across global financial markets, shaping asset-pricing regimes and cross-market liquidity.
 
 ## Canon Operational Artifact: Banking & Credit Allocation Constraint Profile (`F-CRD`)
 

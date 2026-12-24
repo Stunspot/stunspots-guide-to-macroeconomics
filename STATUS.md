@@ -1,13 +1,13 @@
 # Status — Stunspot’s Guide to Macroeconomics
 
-*Stunspot’s Guide to Macroeconomics* is at **v1.1** (`2026-12-22`): a reconciled, citation-cleaned, operationally unified update of the 13-report Macro-Financial Systems canon (building on the initial v1.0 release of `2026-06-27`).
+*Stunspot’s Guide to Macroeconomics* is at **v1.2** (`2026-12-24`): a reconciled, citation-cleaned, operationally unified update of the 13-report Macro-Financial Systems canon (building on the initial v1.0 release of `2026-06-27`).
 
 The corpus is structured for AI/RAG ingestion, project knowledge upload, source-level inspection, citation-aware retrieval, and macro-financial reference.
 
 ## Release State
 
-- Version: **1.1**
-- Release date: **2026-12-22** (initial v1.0 release: **2026-06-27**)
+- Version: **1.2**
+- Release date: **2026-12-24** (initial v1.0 release: **2026-06-27**)
 - Source reports: **13** (`A` through `M`)
 - Operational Canon Artifact IDs: **13** (`A-ONT` through `M-STR`, unified in Report M)
 - Compiled packs: **4**

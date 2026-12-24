@@ -1,8 +1,47 @@
+---
+type: Reference
+title: "C. Macro-Causal Architecture & Economic Regime Theory — A Systems-Level Framework for Economic Cycles, Regime Shifts, and Structural Transitions"
+description: "Establishes regime-aware causal reasoning: cycles, constraints, feedback loops, structural breaks, and endogenous vulnerability."
+tags:
+  - macroeconomics
+  - monetary-systems
+  - macro-causal
+  - architecture
+  - economic
+  - regime
+  - c-reg
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-monetary-ontology-and-economic-reality-models.md"
+    title: "A. Monetary Ontology & Economic Reality Models — The Nature of Money, Credit, Collateral, and Financial Abstraction"
+  - id: canon-b-liq
+    resource: "/b-liquidity-physics-and-global-capital-flow-dynamics.md"
+    title: "B. Liquidity Physics and Global Capital Flow Dynamics — The Mechanics of Liquidity Creation, Destruction, and Transmission Across Financial Systems"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039281"
+    title: "Stunspot’s Guide to Macroeconomics (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report C (14 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot’s Guide to Macroeconomics"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "C"
+x-cd-artifact-id: "C-REG"
+x-cd-volume: "Volume 1. A-C — Foundations of Monetary Reality, Liquidity, and Economic Causality"
+---
 # C. Macro-Causal Architecture & Economic Regime Theory — A Systems-Level Framework for Economic Cycles, Regime Shifts, and Structural Transitions
 
 Macroeconomic causality is not a static set of rules; it is highly state-dependent and governed by shifting structural constraints. Traditional economic models often assume a linear transmission of policy moves, market signals, and credit events. In reality, identical policy interventions can yield radically different outcomes depending on the active binding constraints, balance-sheet conditions, institutional credibility, and dominant feedback loops of the prevailing economic regime. A policy rate cut during a disinflationary soft-landing expansion behaves differently than a rate cut during a systemic banking crisis or a balance-sheet recession. Similarly, a fiscal expansion in a demand-starved economy has entirely different macroeconomic consequences than a fiscal expansion in a supply-constrained, inflationary regime.
 
-To interpret the real-time stream of global macroeconomic data, market operators must first identify the structural regime. This report establishes a comprehensive systems-level framework for analyzing economic cycles, regime shifts, and structural transitions. Building upon the monetary ontology defined in *Report A* and the liquidity physics detailed in *Report B*, this framework transforms macro analysis from isolated indicator-watching into systematic regime interpretation.
+To interpret the real-time stream of global macroeconomic data, market operators must first identify the structural regime. This report establishes a comprehensive systems-level framework for analyzing economic cycles, regime shifts, and structural transitions. Building upon the monetary ontology defined in *[Report A](./a-monetary-ontology-and-economic-reality-models.md)* and the liquidity physics detailed in *[Report B](./b-liquidity-physics-and-global-capital-flow-dynamics.md)*, this framework transforms macro analysis from isolated indicator-watching into systematic regime interpretation.
 
 ## Section 1: The Macro-Causal Grammar
 
@@ -332,14 +371,14 @@ The following conditional trajectories outline how the macroeconomic system evol
 
 ### Applied Handoff to Report D: Central Banking Systems & Monetary Intervention Architecture
 
-This structural framework serves as the interpretive operating system for understanding central bank behavior. *Report D* will inherit the macro-causal grammar, regime classification matrix, and transition diagnostics established here and apply them directly to the mechanics of central banking operations, balance-sheet manipulations, and liquidity interventions.
+This structural framework serves as the interpretive operating system for understanding central bank behavior. *[Report D](./d-central-banking-systems-and-monetary-intervention-architecture.md)* will inherit the macro-causal grammar, regime classification matrix, and transition diagnostics established here and apply them directly to the mechanics of central banking operations, balance-sheet manipulations, and liquidity interventions.
 
-When *Report D* analyzes the central bank’s operational toolkit—the discount window, reserve requirements, repo facilities, swap lines, quantitative easing, and yield-curve control—it must not treat these tools as mechanical levers operating in a vacuum. Instead, *Report D* will operationalize the following core principles inherited from this report:
+When *[Report D](./d-central-banking-systems-and-monetary-intervention-architecture.md)* analyzes the central bank’s operational toolkit—the discount window, reserve requirements, repo facilities, swap lines, quantitative easing, and yield-curve control—it must not treat these tools as mechanical levers operating in a vacuum. Instead, *[Report D](./d-central-banking-systems-and-monetary-intervention-architecture.md)* will operationalize the following core principles inherited from this report:
 
-1. **The State-Dependent Policy Reaction Function (PRF)**: *Report D* will show how the central bank’s operational objectives are dictated by the active economic regime. It will explain why central banks are forced to pivot from standard price-stability rules (such as the Taylor Rule) to emergency financial-stability backstops when Minskyan Ponzi finance structures threaten systemic banking collapse.
-2. **The Sovereign Interest Snowball Constraint**: Under a fiscal dominance regime, central bank balance-sheet size and rate decisions are dictated by the Treasury's financing requirements. *Report D* will show how the central bank acts as the "captive buyer" of sovereign debt, managing interest rate volatility and capping yields to prevent systemic government debt-service defaults.
-3. **The Credit Channel & NBFI Transmission**: Traditional monetary transmission models focus on the commercial banking sector. *Report D* will trace how modern liquidity interventions must navigate the non-bank financial intermediation (NBFI) sector, addressing private credit collateral channels and shadow funding runs during crisis cascades.
-4. **The Real Rate (`r*`) Demographic Boundary**: *Report D* will analyze how the central bank's inflation target and neutral rate settings are constrained by the physical reality of the Great Demographic Reversal and biophysical EROI boundaries, demonstrating the limits of nominal monetary intervention in a structurally supply-constrained world.
+1. **The State-Dependent Policy Reaction Function (PRF)**: *[Report D](./d-central-banking-systems-and-monetary-intervention-architecture.md)* will show how the central bank’s operational objectives are dictated by the active economic regime. It will explain why central banks are forced to pivot from standard price-stability rules (such as the Taylor Rule) to emergency financial-stability backstops when Minskyan Ponzi finance structures threaten systemic banking collapse.
+2. **The Sovereign Interest Snowball Constraint**: Under a fiscal dominance regime, central bank balance-sheet size and rate decisions are dictated by the Treasury's financing requirements. *[Report D](./d-central-banking-systems-and-monetary-intervention-architecture.md)* will show how the central bank acts as the "captive buyer" of sovereign debt, managing interest rate volatility and capping yields to prevent systemic government debt-service defaults.
+3. **The Credit Channel & NBFI Transmission**: Traditional monetary transmission models focus on the commercial banking sector. *[Report D](./d-central-banking-systems-and-monetary-intervention-architecture.md)* will trace how modern liquidity interventions must navigate the non-bank financial intermediation (NBFI) sector, addressing private credit collateral channels and shadow funding runs during crisis cascades.
+4. **The Real Rate (`r*`) Demographic Boundary**: *[Report D](./d-central-banking-systems-and-monetary-intervention-architecture.md)* will analyze how the central bank's inflation target and neutral rate settings are constrained by the physical reality of the Great Demographic Reversal and biophysical EROI boundaries, demonstrating the limits of nominal monetary intervention in a structurally supply-constrained world.
 
 ## Canon Operational Artifact: Macro-Causal & Economic Regime Classification Card (`C-REG`)
 

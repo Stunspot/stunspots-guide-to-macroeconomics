@@ -1,3 +1,39 @@
+---
+type: Reference
+title: "B. Liquidity Physics and Global Capital Flow Dynamics — The Mechanics of Liquidity Creation, Destruction, and Transmission Across Financial Systems"
+description: "Explains liquidity as a dynamic system of funding availability, balance-sheet capacity, credit expansion, collateral usability, and global transmission."
+tags:
+  - macroeconomics
+  - monetary-systems
+  - liquidity
+  - physics
+  - global
+  - capital
+  - b-liq
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-monetary-ontology-and-economic-reality-models.md"
+    title: "A. Monetary Ontology & Economic Reality Models — The Nature of Money, Credit, Collateral, and Financial Abstraction"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039281"
+    title: "Stunspot’s Guide to Macroeconomics (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report B (15 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot’s Guide to Macroeconomics"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "B"
+x-cd-artifact-id: "B-LIQ"
+x-cd-volume: "Volume 1. A-C — Foundations of Monetary Reality, Liquidity, and Economic Causality"
+---
 # B. Liquidity Physics and Global Capital Flow Dynamics — The Mechanics of Liquidity Creation, Destruction, and Transmission Across Financial Systems
 
 ## Money Market Plumbing and the Intraday Kinetic Flow of Reserves
@@ -35,7 +71,7 @@ Because of this structural segmentation, localized collateral bottlenecks, balan
 
 In wholesale financial markets, credit is rarely extended on an unsecured basis; instead, modern market plumbing is powered by collateral. Pledged financial collateral functions as a form of high-powered shadow money. Just as the commercial banking system creates inside money through a reserve multiplier, the shadow banking system creates credit and liquidity through the reuse and velocity of pledged collateral.
 
-The theoretical leverage limit and infinite-chain cash multiplier are governed by the haircut `h` applied to pledged assets (matching Report A):
+The theoretical leverage limit and infinite-chain cash multiplier are governed by the haircut `h` applied to pledged assets (matching [Report A](./a-monetary-ontology-and-economic-reality-models.md)):
 
 ```text
 Single-Layer Maximum Leverage = 1 / h
@@ -296,7 +332,7 @@ Report B supplies the always-on Tier 1 framing hook `B-LIQ` for diagnosing kinet
 
 ## Handoff Note to Report C: Macro-Causal Architecture & Economic Regime Theory
 
-With static monetary ontology (`A-ONT`) and kinetic liquidity plumbing (`B-LIQ`) established, **Report C: Macro-Causal Architecture & Economic Regime Theory** lifts the analysis from funding conduits to whole-system regime behavior—mapping how cycles, binding real constraints, policy reaction functions, and reflexive loops shift the sign and magnitude of every liquidity transmission channel.
+With static monetary ontology (`A-ONT`) and kinetic liquidity plumbing (`B-LIQ`) established, **[Report C](./c-macro-causal-architecture-and-economic-regime-theory.md): Macro-Causal Architecture & Economic Regime Theory** lifts the analysis from funding conduits to whole-system regime behavior—mapping how cycles, binding real constraints, policy reaction functions, and reflexive loops shift the sign and magnitude of every liquidity transmission channel.
 
 ## Primary Anchor Bibliography
 

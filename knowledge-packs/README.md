@@ -6,11 +6,11 @@ Use the compiled packs unless you have a specific reason not to.
 
 ## Pack Types
 
-| Pack | Files | Best Use |
-|---|---:|---|
-| Source reports | 13 | Precise retrieval, selective upload, citation, editing. |
-| Compiled packs | 4 | Recommended default: grouped coverage with lower file count. |
-| Omnibus | 1 | One-file import, local archive, or strong long-context/RAG systems. |
+| Pack | Files | Total Size | Best Use |
+|---|---:|---:|---|
+| Source reports (`by-report/`, OKF v0.3) | 13 (+ `index.md`, `log.md`) | 853 KB | Precise retrieval, selective upload, citation, editing. |
+| Compiled packs (`compiled-packs/`) | 4 | 839 KB | Recommended default: grouped coverage with lower file count. |
+| Omnibus (`omnibus/`) | 1 | 841 KB | One-file import, local archive, or strong long-context/RAG systems. |
 
 ## Source Reports
 
@@ -38,3 +38,8 @@ Use the compiled packs unless you have a specific reason not to.
 ## Omnibus
 
 - [Stunspot’s Guide to Macroeconomics — Complete Omnibus](https://github.com/Stunspot/stunspots-guide-to-macroeconomics/blob/main/knowledge-packs/omnibus/knowledge-macroeconomics-omnibus.md)
+
+## OKF v0.3 Bundle
+
+- [OKF v0.3 Bundle Index (`index.md`)](./by-report/index.md)
+- [OKF Bundle Update Log (`log.md`)](./by-report/log.md)
