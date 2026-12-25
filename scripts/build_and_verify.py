@@ -627,6 +627,58 @@ def check_all() -> int:
                         errors.append(f"{rel_doc}:{ln_no} Vol. {v_idx} mentions {got_kb!r}, expected {exp_kb!r}")
 
 
+
+    # Professional AI/web standards checks (llms.txt, AGENTS.md, context7.json, .zenodo.json, robots.txt, sitemap, JSON-LD, CI)
+    for req_std in ("AGENTS.md", "context7.json", ".zenodo.json", "docs/llms.txt", "docs/robots.txt", ".github/workflows/verify-canon.yml"):
+        if not (REPO_ROOT / req_std).is_file():
+            errors.append(f"Missing required standard artifact: {req_std}")
+    if (REPO_ROOT / "context7.json").is_file():
+        try:
+            c7_data = json.loads((REPO_ROOT / "context7.json").read_text(encoding="utf-8"))
+            if c7_data.get("$schema") != "https://context7.com/schema/context7.json":
+                errors.append("context7.json missing official $schema URL")
+        except json.JSONDecodeError as exc:
+            errors.append(f"Invalid context7.json: {exc}")
+    if (REPO_ROOT / ".zenodo.json").is_file():
+        try:
+            z_data = json.loads((REPO_ROOT / ".zenodo.json").read_text(encoding="utf-8"))
+            if z_data.get("license") != "cc-by-4.0" or z_data.get("upload_type") != "dataset":
+                errors.append(".zenodo.json license/upload_type mismatch")
+        except json.JSONDecodeError as exc:
+            errors.append(f"Invalid .zenodo.json: {exc}")
+    if (REPO_ROOT / "docs/llms.txt").is_file():
+        llms_txt = (REPO_ROOT / "docs/llms.txt").read_text(encoding="utf-8")
+        if canon_ver not in llms_txt or "index.md" not in llms_txt:
+            errors.append("docs/llms.txt missing current version or OKF index.md pointer")
+        prev_pos = -1
+        for rep_code in sorted(reports.keys()):
+            fn = reports[rep_code]["filename"]
+            pos = llms_txt.find(fn)
+            if pos < 0:
+                errors.append(f"docs/llms.txt missing canonical report {fn}")
+            elif pos < prev_pos:
+                errors.append(f"docs/llms.txt report {fn} out of canonical order")
+            else:
+                prev_pos = pos
+    if (REPO_ROOT / "docs/robots.txt").is_file():
+        if "Sitemap:" not in (REPO_ROOT / "docs/robots.txt").read_text(encoding="utf-8"):
+            errors.append("docs/robots.txt missing Sitemap directive")
+    if (REPO_ROOT / "docs/_config.yml").is_file():
+        if "jekyll-sitemap" not in (REPO_ROOT / "docs/_config.yml").read_text(encoding="utf-8"):
+            errors.append("docs/_config.yml missing jekyll-sitemap plugin")
+    if (REPO_ROOT / "docs/_layouts/default.html").is_file():
+        lay_txt = (REPO_ROOT / "docs/_layouts/default.html").read_text(encoding="utf-8")
+        m_ld = re.search(r'<script type="application/ld\+json">\s*([\s\S]*?)\s*</script>', lay_txt)
+        if not m_ld:
+            errors.append("docs/_layouts/default.html missing application/ld+json block")
+        else:
+            try:
+                ld_obj = json.loads(m_ld.group(1))
+                if ld_obj.get("@type") != "Dataset" or ld_obj.get("version") != canon_ver or ld_obj.get("dateModified") != release_date:
+                    errors.append("docs/_layouts/default.html JSON-LD @type/version/dateModified mismatch")
+            except json.JSONDecodeError as exc:
+                errors.append(f"Invalid JSON-LD in docs/_layouts/default.html: {exc}")
+
     if errors:
         print(f"VERIFICATION FAILED ({len(errors)} error(s)):")
         for err in errors:

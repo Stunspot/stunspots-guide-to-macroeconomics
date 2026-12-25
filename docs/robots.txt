@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stunspot.github.io/stunspots-guide-to-macroeconomics/sitemap.xml
