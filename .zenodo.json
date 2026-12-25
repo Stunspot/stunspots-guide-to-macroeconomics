@@ -1,0 +1,37 @@
+{
+  "title": "Stunspot’s Guide to Macroeconomics",
+  "description": "A model-facing macroeconomics canon for monetary systems, liquidity regimes, financial instability, and institutional strategy.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Walker, Sam",
+      "affiliation": "Collaborative Dynamics"
+    }
+  ],
+  "keywords": [
+    "macroeconomics",
+    "macro-finance",
+    "monetary-systems",
+    "liquidity",
+    "financial-instability",
+    "knowledge-systems",
+    "rag",
+    "open-knowledge-format",
+    "okf",
+    "llms-txt"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://stunspot.github.io/stunspots-guide-to-macroeconomics/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Stunspot/stunspots-guides",
+      "relation": "isPartOf",
+      "scheme": "url"
+    }
+  ]
+}

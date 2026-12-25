@@ -1,0 +1,33 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Stunspot’s Guide to Macroeconomics",
+  "description": "A model-facing macroeconomics canon for monetary systems, liquidity regimes, financial instability, and institutional strategy.",
+  "folders": [
+    "knowledge-packs/by-report",
+    "docs"
+  ],
+  "excludeFolders": [
+    "knowledge-packs/compiled-packs",
+    "knowledge-packs/omnibus",
+    "docs/assets",
+    "docs/_layouts",
+    "scripts",
+    ".github"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "LICENSE.md",
+    "SECURITY.md",
+    "SUPPORT.md",
+    "CONTRIBUTING.md",
+    "MANIFEST.md",
+    "STATUS.md",
+    "log.md"
+  ],
+  "rules": [
+    "Canonical source authority is knowledge-packs/by-report/ (OKF v0.3 bundle with Reference and Playbook frontmatter).",
+    "Do not index compiled-packs/ or omnibus/ alongside by-report/ to prevent duplicate chunks.",
+    "Activate only the 1-3 domain lenses relevant to the active task rather than dumping full taxonomies.",
+    "Verify consequential claims against current primary sources, empirical measurements, and qualified domain experts."
+  ]
+}

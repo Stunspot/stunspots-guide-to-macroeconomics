@@ -4,7 +4,7 @@ Updated: 2026-12-24
 Version: 1.2 (2026-12-24, OKF v0.3; v1.1 reconciliation: 2026-12-22; initial v1.0 release: 2026-06-27)  
 Repository: <https://github.com/Stunspot/stunspots-guide-to-macroeconomics>
 
-This manifest records the complete public repository structure, source-to-output mappings, operational artifact inventory, and knowledge-pack organization for *Stunspot’s Guide to Macroeconomics*. All **50 tracked repository files** are explicitly accounted for in this manifest.
+This manifest records the complete public repository structure, source-to-output mappings, operational artifact inventory, and knowledge-pack organization for *Stunspot’s Guide to Macroeconomics*. All **59 tracked repository files** are explicitly accounted for in this manifest.
 
 ## Citation and Archive
 
@@ -21,11 +21,13 @@ This manifest records the complete public repository structure, source-to-output
 
 ## Counts
 
-- Total tracked repository files: **50**
-- Root metadata, governance, and housekeeping files: **13**
-- GitHub templates and CI workflow files (`.github/`): **6**
-- Docs navigation, layout, style, and brand asset files (`docs/`): **12**
+- Total tracked repository files: **59**
+- Root metadata, governance, and housekeeping files: **16**
+- GitHub templates and CI workflow files (`.github/`): **7**
+- Docs navigation, layout, style, and brand asset files (`docs/`): **14**
+- Build and verification script (`scripts/build_and_verify.py`): **1**
 - Knowledge-pack index file (`knowledge-packs/README.md`): **1**
+- OKF v0.3 bundle reserved files (`knowledge-packs/by-report/index.md`, `log.md`): **2**
 - Source reports (`knowledge-packs/by-report/`): **13**
 - Operational Canon Artifact IDs (`A-ONT` through `M-STR`): **13**
 - Compiled packs (`knowledge-packs/compiled-packs/`): **4**
@@ -34,7 +36,7 @@ This manifest records the complete public repository structure, source-to-output
 
 ## Public Repository Files
 
-### Root Metadata, Governance, and Housekeeping Files (13)
+### Root Metadata, Governance, and Housekeeping Files (16)
 
 - `.editorconfig` — cross-editor indentation, charset, and LF newline rules.
 - `.gitattributes` — Git text normalization (`eol=lf`) and binary rules.
@@ -49,8 +51,11 @@ This manifest records the complete public repository structure, source-to-output
 - `STATUS.md` — release maturity, canon inventory, and usage boundaries.
 - `SUPPORT.md` — repository issue-routing and reader support pointers.
 - `manifest.json` — machine-readable repository and corpus manifest.
+- `AGENTS.md` — cross-harness agent operating contract for consuming and maintaining the canon.
+- `context7.json` — Upstash Context7 deduplicated documentation indexing config.
+- `.zenodo.json` — Zenodo archival release metadata schema (`cc-by-4.0`).
 
-### GitHub Templates and CI Workflows (6)
+### GitHub Templates and CI Workflows (7)
 
 - `.github/ISSUE_TEMPLATE/broken-link-or-file-issue.yml` — issue template for broken links or file anomalies.
 - `.github/ISSUE_TEMPLATE/config.yml` — GitHub issue chooser configuration.
@@ -58,11 +63,14 @@ This manifest records the complete public repository structure, source-to-output
 - `.github/ISSUE_TEMPLATE/typo-or-clarity-fix.yml` — issue template for prose or formatting fixes.
 - `.github/pull_request_template.md` — pull-request checklist template.
 - `.github/workflows/line-ending-policy.yml` — automated CI gate enforcing repository LF line-ending hygiene.
+- `.github/workflows/verify-canon.yml` — automated CI gate running `scripts/build_and_verify.py --check` (zero-dependency and PyYAML modes).
 
-### Docs Navigation, Layouts, Styles, and Brand Assets (12)
+### Docs Navigation, Layouts, Styles, and Brand Assets (14)
 
 - `docs/_config.yml` — GitHub Pages site configuration.
-- `docs/_layouts/default.html` — GitHub Pages HTML layout template.
+- `docs/_layouts/default.html` — GitHub Pages HTML layout template with Schema.org `Dataset` JSON-LD.
+- `docs/llms.txt` — `llmstxt.org` machine-readable canon index.
+- `docs/robots.txt` — crawler directives and `sitemap.xml` pointer.
 - `docs/assets/brand/coldwire-bg.jpg` — GitHub Pages background texture asset.
 - `docs/assets/brand/pages-hero.png` — GitHub Pages landing-page hero banner.
 - `docs/assets/brand/readme-hero.jpg` — JPEG variant of repository hero banner.
